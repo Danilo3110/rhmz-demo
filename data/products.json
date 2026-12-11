@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T22:54:21.527Z",
+  "generatedAt": "2026-12-11T12:04:49.302Z",
   "products": [
     {
       "id": "automatske-stanice",
       "sourceUrl": "https://www.hidmet.gov.rs/latin/osmotreni/automatske.php",
       "fetchedAt": "2026-12-01T02:21:53.377Z",
-      "lastAttemptAt": "2026-12-10T22:54:12.285Z",
+      "lastAttemptAt": "2026-12-11T12:04:40.678Z",
       "status": "error",
       "issuedAt": null,
       "observedAt": "2026-12-01T02:10:00.000Z",
@@ -697,15 +697,15 @@
     {
       "id": "padavine",
       "sourceUrl": "https://www.hidmet.gov.rs/latin/osmotreni/padavine.php",
-      "fetchedAt": "2026-12-10T22:54:16.070Z",
-      "lastAttemptAt": "2026-12-10T22:54:16.070Z",
+      "fetchedAt": "2026-12-11T12:04:44.427Z",
+      "lastAttemptAt": "2026-12-11T12:04:44.427Z",
       "status": "ok",
-      "issuedAt": "2026-12-10T10:13:01.000Z",
-      "observedAt": "2026-12-10T06:00:00.000Z",
+      "issuedAt": "2026-12-11T10:13:01.000Z",
+      "observedAt": "2026-12-11T06:00:00.000Z",
       "validDates": [
-        "2026-12-10"
+        "2026-12-11"
       ],
-      "noteSr": "Količina padavina za 24 časa do 07:00 po lokalnom vremenu na označeni datum. Izvorni izveštaj: Podaci ažurirani: 2026-12-10T11:13:01+01:00 Padavine mm za 24 časa Sneg možete pogledati ovde Podaci se odnose na period 24 časa 07:00 (06:00 UTC) prethodnog dana, do 07:00 (06:00 UTC) danas Podaci se ažuriraju u 09:14 po lokalnom vremenu Kliknite na naziv stanice za grafički prikaz",
+      "noteSr": "Količina padavina za 24 časa do 07:00 po lokalnom vremenu na označeni datum. Izvorni izveštaj: Podaci ažurirani: 2026-12-11T11:13:01+01:00 Padavine mm za 24 časa Sneg možete pogledati ovde Podaci se odnose na period 24 časa 07:00 (06:00 UTC) prethodnog dana, do 07:00 (06:00 UTC) danas Podaci se ažuriraju u 09:14 po lokalnom vremenu Kliknite na naziv stanice za grafički prikaz",
       "noteEn": "24-hour precipitation ending at 07:00 local time on the displayed date. Snow is a separate measurement in centimetres. Missing readings remain unavailable.",
       "attribution": "RHMZ Srbije",
       "tables": [
@@ -740,7 +740,7 @@
             {
               "cells": [
                 "Banatski Karlovac",
-                2.1,
+                1.7,
                 "Dunav",
                 "Alibunar"
               ]
@@ -748,7 +748,7 @@
             {
               "cells": [
                 "Beograd-Vračar",
-                2.2,
+                null,
                 "Sava",
                 "Beograd-Savski Venac"
               ]
@@ -756,7 +756,7 @@
             {
               "cells": [
                 "Crni Vrh",
-                0.6,
+                1.2,
                 "Timok",
                 "Bor"
               ]
@@ -764,7 +764,7 @@
             {
               "cells": [
                 "Ćuprija",
-                2.2,
+                5.9,
                 "Velika Morava",
                 "Ćuprija"
               ]
@@ -772,7 +772,7 @@
             {
               "cells": [
                 "Dimitrovgrad",
-                0.1,
+                2.1,
                 "Nišava",
                 "Dimitrovgrad"
               ]
@@ -780,7 +780,7 @@
             {
               "cells": [
                 "Kikinda",
-                5,
+                2.2,
                 "Tisa",
                 "Kikinda"
               ]
@@ -788,7 +788,7 @@
             {
               "cells": [
                 "Kopaonik",
-                10.2,
+                14,
                 "Ibar",
                 "Raška"
               ]
@@ -796,7 +796,7 @@
             {
               "cells": [
                 "Kragujevac",
-                1.1,
+                1.6,
                 "Velika Morava",
                 "Kragujevac"
               ]
@@ -804,7 +804,7 @@
             {
               "cells": [
                 "Kraljevo",
-                2.4,
+                4.9,
                 "Ibar",
                 "Kraljevo"
               ]
@@ -812,7 +812,7 @@
             {
               "cells": [
                 "Kruševac",
-                1.6,
+                5.7,
                 "Zapadna Morava",
                 "Kruševac"
               ]
@@ -820,7 +820,7 @@
             {
               "cells": [
                 "Kuršumlija",
-                0.5,
+                2.9,
                 "Toplica",
                 "Kuršumlija"
               ]
@@ -828,7 +828,7 @@
             {
               "cells": [
                 "Leskovac",
-                3.7,
+                5.5,
                 "Južna Morava",
                 "Leskovac"
               ]
@@ -836,7 +836,7 @@
             {
               "cells": [
                 "Loznica",
-                3.3,
+                2.3,
                 "Drina",
                 "Loznica"
               ]
@@ -852,7 +852,7 @@
             {
               "cells": [
                 "Niš",
-                1.1,
+                3.7,
                 "Nišava",
                 "Niš"
               ]
@@ -868,7 +868,7 @@
             {
               "cells": [
                 "Požega",
-                0.1,
+                null,
                 "Zapadna Morava",
                 "Požega"
               ]
@@ -876,7 +876,7 @@
             {
               "cells": [
                 "Rimski Šančevi",
-                5.1,
+                2.8,
                 "Dunav",
                 "Novi Sad"
               ]
@@ -884,7 +884,7 @@
             {
               "cells": [
                 "Sjenica",
-                0.4,
+                1.7,
                 "Uvac",
                 "Sjenica"
               ]
@@ -892,7 +892,7 @@
             {
               "cells": [
                 "Smederevska Palanka",
-                1.3,
+                3.3,
                 "Jasenica",
                 "Smederevska Palanka"
               ]
@@ -900,7 +900,7 @@
             {
               "cells": [
                 "Sombor",
-                7.1,
+                2,
                 "Dunav",
                 "Sombor"
               ]
@@ -908,7 +908,7 @@
             {
               "cells": [
                 "Sremska Mitrovica",
-                2.4,
+                1.6,
                 "Sava",
                 "Sremska Mitrovica"
               ]
@@ -916,7 +916,7 @@
             {
               "cells": [
                 "Valjevo",
-                1.5,
+                2.5,
                 "Kolubara",
                 "Valjevo"
               ]
@@ -924,7 +924,7 @@
             {
               "cells": [
                 "Veliko Gradište",
-                1.5,
+                7.5,
                 "Dunav",
                 "Veliko Gradište"
               ]
@@ -932,7 +932,7 @@
             {
               "cells": [
                 "Vranje",
-                0.1,
+                6.5,
                 "Južna Morava",
                 "Vranje"
               ]
@@ -940,7 +940,7 @@
             {
               "cells": [
                 "Zaječar",
-                0.2,
+                null,
                 "Timok",
                 "Zaječar"
               ]
@@ -948,7 +948,7 @@
             {
               "cells": [
                 "Zlatibor",
-                1.4,
+                2.3,
                 "Rzav",
                 "Zlatibor"
               ]
@@ -956,7 +956,7 @@
             {
               "cells": [
                 "Zrenjanin",
-                6.1,
+                2.3,
                 "Begej",
                 "Zrenjanin"
               ]
@@ -1001,114 +1001,51 @@
               "cells": [
                 "Stara Planina",
                 null,
-                4,
+                10,
                 "Timok",
                 "Knjaževac"
               ]
             },
             {
               "cells": [
-                "Jošanička Banja",
-                6,
-                1,
-                "Ibar",
-                "Raška"
-              ]
-            },
-            {
-              "cells": [
-                "Sopot",
-                6,
-                null,
-                "Kubršnica",
-                "Beograd Sopot"
-              ]
-            },
-            {
-              "cells": [
-                "Čumić",
-                5.6,
-                null,
-                "Velika Morava",
-                "Kragujevac"
-              ]
-            },
-            {
-              "cells": [
-                "Blaževo",
-                4.4,
-                12,
-                "Toplica",
-                "Brus"
-              ]
-            },
-            {
-              "cells": [
-                "Beograd-Senjak",
-                4,
-                null,
-                "Sava",
-                "Beograd-Savski Venac"
-              ]
-            },
-            {
-              "cells": [
-                "RC Valjevo",
-                3.4,
-                5,
-                "Kolubara",
-                "Valjevo"
-              ]
-            },
-            {
-              "cells": [
-                "Crnča",
+                "Kaona",
+                9.6,
                 3,
-                null,
-                "Drina",
-                "Ljubovija"
+                "Ibar",
+                "Kraljevo"
               ]
             },
             {
               "cells": [
                 "RC Kukavica",
-                2.9,
-                25,
+                8.2,
+                32,
                 "Južna Morava",
                 "Leskovac"
               ]
             },
             {
               "cells": [
-                "RC Bešnjaja",
-                2.8,
+                "Ratković",
                 7,
+                null,
                 "Velika Morava",
-                "Kragujevac"
+                "Rekovac"
               ]
             },
             {
               "cells": [
-                "Beograd Košutnjak",
-                2.7,
+                "RC Kruševac",
+                6.4,
                 null,
-                "Sava",
-                "Beograd-Čukarica"
+                "Zapadna Morava",
+                "Kruševac"
               ]
             },
             {
               "cells": [
-                "Inđija",
-                2.7,
-                null,
-                "Dunav",
-                "Inđija"
-              ]
-            },
-            {
-              "cells": [
-                "Bunar",
-                2.6,
+                "Jagodina",
+                5.7,
                 null,
                 "Velika Morava",
                 "Jagodina"
@@ -1117,7 +1054,7 @@
             {
               "cells": [
                 "Vojska",
-                2.6,
+                5,
                 null,
                 "Velika Morava",
                 "Svilajnac"
@@ -1125,80 +1062,26 @@
             },
             {
               "cells": [
-                "Rekovac",
-                2.4,
-                null,
+                "RC Bešnjaja",
+                4.7,
+                4,
                 "Velika Morava",
-                "Rekovac"
-              ]
-            },
-            {
-              "cells": [
-                "Suvodol",
-                2.4,
-                null,
-                "Dunav",
-                "Smederevo"
-              ]
-            },
-            {
-              "cells": [
-                "RC Kruševac",
-                2,
-                null,
-                "Zapadna Morava",
-                "Kruševac"
-              ]
-            },
-            {
-              "cells": [
-                "Ratković",
-                2,
-                8,
-                "Velika Morava",
-                "Rekovac"
+                "Kragujevac"
               ]
             },
             {
               "cells": [
                 "RC Bukulja",
-                2,
-                14,
+                4.5,
+                11,
                 "Kubršnica",
                 "Aranđelovac"
               ]
             },
             {
               "cells": [
-                "RC Petrovac",
-                1.5,
-                null,
-                "Mlava",
-                "Petrovac na Mlavi"
-              ]
-            },
-            {
-              "cells": [
-                "Pirot",
-                1.1,
-                null,
-                "Nišava",
-                "Pirot"
-              ]
-            },
-            {
-              "cells": [
-                "Sokobanja",
-                0.9,
-                null,
-                "Južna Morava",
-                "Sokobanja"
-              ]
-            },
-            {
-              "cells": [
-                "Jagodina",
-                0.7,
+                "Bunar",
+                4.5,
                 null,
                 "Velika Morava",
                 "Jagodina"
@@ -1206,17 +1089,134 @@
             },
             {
               "cells": [
+                "RC Petrovac",
+                4,
+                null,
+                "Mlava",
+                "Petrovac na Mlavi"
+              ]
+            },
+            {
+              "cells": [
+                "Predajane",
+                3.7,
+                1,
+                "Južna Morava",
+                "Leskovac"
+              ]
+            },
+            {
+              "cells": [
+                "Pirot",
+                3.3,
+                null,
+                "Nišava",
+                "Pirot"
+              ]
+            },
+            {
+              "cells": [
+                "Inđija",
+                2.9,
+                null,
+                "Dunav",
+                "Inđija"
+              ]
+            },
+            {
+              "cells": [
+                "Crnča",
+                2.8,
+                null,
+                "Drina",
+                "Ljubovija"
+              ]
+            },
+            {
+              "cells": [
+                "RC Valjevo",
+                2.6,
+                null,
+                "Kolubara",
+                "Valjevo"
+              ]
+            },
+            {
+              "cells": [
+                "Suvodol",
+                2.3,
+                null,
+                "Dunav",
+                "Smederevo"
+              ]
+            },
+            {
+              "cells": [
+                "Čumić",
+                2.2,
+                null,
+                "Velika Morava",
+                "Kragujevac"
+              ]
+            },
+            {
+              "cells": [
+                "Sokobanja",
+                2.1,
+                null,
+                "Južna Morava",
+                "Sokobanja"
+              ]
+            },
+            {
+              "cells": [
                 "RC Užice",
-                0.7,
-                6,
+                1.9,
+                5,
                 "Zapadna Morava",
                 "Užice"
               ]
             },
             {
               "cells": [
+                "Blaževo",
+                1,
+                9,
+                "Toplica",
+                "Brus"
+              ]
+            },
+            {
+              "cells": [
+                "Rekovac",
+                0.9,
+                null,
+                "Velika Morava",
+                "Rekovac"
+              ]
+            },
+            {
+              "cells": [
+                "Sopot",
+                0.9,
+                null,
+                "Kubršnica",
+                "Beograd Sopot"
+              ]
+            },
+            {
+              "cells": [
+                "Beograd-Senjak",
+                0.8,
+                null,
+                "Sava",
+                "Beograd-Savski Venac"
+              ]
+            },
+            {
+              "cells": [
                 "RC Sjenica",
-                0.6,
+                0.4,
                 10,
                 "Uvac",
                 "Sjenica"
@@ -1224,29 +1224,11 @@
             },
             {
               "cells": [
-                "Predajane",
-                0.2,
-                null,
-                "Južna Morava",
-                "Leskovac"
-              ]
-            },
-            {
-              "cells": [
-                "Kaona",
-                null,
-                5,
+                "Jošanička Banja",
+                0.1,
+                1,
                 "Ibar",
-                "Kraljevo"
-              ]
-            },
-            {
-              "cells": [
-                "Sikole",
-                null,
-                3,
-                "Timok",
-                "Negotin"
+                "Raška"
               ]
             }
           ]
@@ -1288,7 +1270,7 @@
             {
               "cells": [
                 "Donja Ljubata",
-                0.7,
+                0.3,
                 4,
                 "Dragovištica",
                 "Bosilegrad"
@@ -1297,8 +1279,8 @@
             {
               "cells": [
                 "Donje Tlamino",
-                null,
-                14,
+                1.3,
+                12,
                 "Dragovištica",
                 "Bosilegrad"
               ]
@@ -1306,8 +1288,8 @@
             {
               "cells": [
                 "Božica",
-                0.8,
-                12,
+                0.2,
+                14,
                 "Dragovištica",
                 "Surdulica"
               ]
@@ -1315,8 +1297,8 @@
             {
               "cells": [
                 "Jagodići",
-                2.6,
-                2,
+                2.5,
+                null,
                 "Drina",
                 "Bajina Bašta"
               ]
@@ -1324,8 +1306,8 @@
             {
               "cells": [
                 "Šljivovica",
-                0.5,
-                8,
+                null,
+                5,
                 "Drina",
                 "Čajetina"
               ]
@@ -1333,8 +1315,8 @@
             {
               "cells": [
                 "Razbojište",
-                1.5,
-                18,
+                3.5,
+                15,
                 "Drina",
                 "Ljubovija"
               ]
@@ -1342,8 +1324,8 @@
             {
               "cells": [
                 "Lipnički Šor",
-                5.5,
-                4,
+                2,
+                null,
                 "Drina",
                 "Loznica"
               ]
@@ -1351,7 +1333,7 @@
             {
               "cells": [
                 "Donja Borina",
-                3.7,
+                1.3,
                 null,
                 "Drina",
                 "Mali Zvornik"
@@ -1360,7 +1342,7 @@
             {
               "cells": [
                 "Ilandža",
-                2.7,
+                1.2,
                 null,
                 "Dunav",
                 "Alibunar"
@@ -1369,7 +1351,7 @@
             {
               "cells": [
                 "Vrčin 2",
-                3,
+                1,
                 null,
                 "Dunav",
                 "Beograd-Grocka"
@@ -1377,17 +1359,8 @@
             },
             {
               "cells": [
-                "Čortanovci",
-                3.5,
-                null,
-                "Dunav",
-                "Inđija"
-              ]
-            },
-            {
-              "cells": [
                 "Mali Stapar",
-                7.9,
+                4.9,
                 null,
                 "Dunav",
                 "Kula"
@@ -1396,7 +1369,7 @@
             {
               "cells": [
                 "Ruski Krstur",
-                6.5,
+                3.4,
                 null,
                 "Dunav",
                 "Kula"
@@ -1405,7 +1378,7 @@
             {
               "cells": [
                 "Sivac",
-                7.5,
+                4.5,
                 null,
                 "Dunav",
                 "Kula"
@@ -1413,17 +1386,26 @@
             },
             {
               "cells": [
-                "Plavna",
+                "Miroč",
+                0.2,
                 null,
-                2,
                 "Dunav",
-                "Negotin"
+                "Majdanpek"
+              ]
+            },
+            {
+              "cells": [
+                "Rudna Glava",
+                0.6,
+                null,
+                "Dunav",
+                "Majdanpek"
               ]
             },
             {
               "cells": [
                 "Rumenka",
-                4.4,
+                2.6,
                 null,
                 "Dunav",
                 "Novi Sad"
@@ -1432,7 +1414,7 @@
             {
               "cells": [
                 "Stepanovićevo",
-                7.2,
+                3.4,
                 null,
                 "Dunav",
                 "Novi Sad"
@@ -1441,7 +1423,7 @@
             {
               "cells": [
                 "Deronje",
-                5,
+                4,
                 null,
                 "Dunav",
                 "Odžaci"
@@ -1450,7 +1432,7 @@
             {
               "cells": [
                 "Mala Krsna",
-                1,
+                2.9,
                 null,
                 "Dunav",
                 "Smederevo"
@@ -1459,16 +1441,7 @@
             {
               "cells": [
                 "Bezdan",
-                5,
-                null,
-                "Dunav",
-                "Sombor"
-              ]
-            },
-            {
-              "cells": [
-                "Riđica",
-                1.4,
+                2,
                 null,
                 "Dunav",
                 "Sombor"
@@ -1477,7 +1450,7 @@
             {
               "cells": [
                 "Studenica",
-                4.4,
+                3.5,
                 1,
                 "Ibar",
                 "Kraljevo"
@@ -1486,7 +1459,7 @@
             {
               "cells": [
                 "Ušće",
-                0.3,
+                4.7,
                 null,
                 "Ibar",
                 "Kraljevo"
@@ -1495,8 +1468,8 @@
             {
               "cells": [
                 "Ribarići",
+                1.4,
                 null,
-                5,
                 "Ibar",
                 "Tutin"
               ]
@@ -1504,7 +1477,7 @@
             {
               "cells": [
                 "Dvorska",
-                7,
+                3.5,
                 null,
                 "Jadar",
                 "Krupanj"
@@ -1513,8 +1486,8 @@
             {
               "cells": [
                 "Stave",
-                4,
-                4,
+                2,
+                null,
                 "Jadar",
                 "Krupanj"
               ]
@@ -1522,7 +1495,7 @@
             {
               "cells": [
                 "Draginac",
-                5.1,
+                3.4,
                 null,
                 "Jadar",
                 "Loznica"
@@ -1531,7 +1504,7 @@
             {
               "cells": [
                 "Joševa",
-                4.8,
+                2.3,
                 null,
                 "Jadar",
                 "Loznica"
@@ -1540,17 +1513,35 @@
             {
               "cells": [
                 "Lešnica",
-                4.5,
-                2,
+                1.1,
+                null,
                 "Jadar",
                 "Loznica"
               ]
             },
             {
               "cells": [
+                "Klisura",
+                4.5,
+                17,
+                "Jerma",
+                "Surdulica"
+              ]
+            },
+            {
+              "cells": [
                 "Glogovica",
-                2.2,
-                1,
+                4.4,
+                null,
+                "Južna Morava",
+                "Aleksinac"
+              ]
+            },
+            {
+              "cells": [
+                "Moravac",
+                2.3,
+                null,
                 "Južna Morava",
                 "Aleksinac"
               ]
@@ -1558,16 +1549,7 @@
             {
               "cells": [
                 "Porodin",
-                4.2,
-                5,
-                "Južna Morava",
-                "Aleksinac"
-              ]
-            },
-            {
-              "cells": [
-                "Rsovac",
-                1.4,
+                3.8,
                 2,
                 "Južna Morava",
                 "Aleksinac"
@@ -1575,8 +1557,26 @@
             },
             {
               "cells": [
+                "Rsovac",
+                5,
+                1,
+                "Južna Morava",
+                "Aleksinac"
+              ]
+            },
+            {
+              "cells": [
+                "Subotinac",
+                2.1,
+                null,
+                "Južna Morava",
+                "Aleksinac"
+              ]
+            },
+            {
+              "cells": [
                 "Vrćenovica",
-                1.8,
+                4.1,
                 null,
                 "Južna Morava",
                 "Aleksinac"
@@ -1585,8 +1585,8 @@
             {
               "cells": [
                 "Rujište",
-                0.6,
-                4,
+                1.4,
+                2,
                 "Južna Morava",
                 "Boljevac"
               ]
@@ -1594,7 +1594,7 @@
             {
               "cells": [
                 "Bogojevce",
-                2.8,
+                7,
                 null,
                 "Južna Morava",
                 "Leskovac"
@@ -1603,7 +1603,7 @@
             {
               "cells": [
                 "Balajnac",
-                1.9,
+                0.8,
                 null,
                 "Južna Morava",
                 "Merošina"
@@ -1612,7 +1612,7 @@
             {
               "cells": [
                 "Jezero",
-                4.1,
+                null,
                 5,
                 "Južna Morava",
                 "Soko Banja"
@@ -1621,62 +1621,44 @@
             {
               "cells": [
                 "Šarbanovac",
-                9,
-                3,
+                5.5,
+                null,
                 "Južna Morava",
                 "Soko Banja"
               ]
             },
             {
               "cells": [
+                "Vlasina Okruglica",
+                9.2,
+                34,
+                "Juzna Morava",
+                "Surdulica"
+              ]
+            },
+            {
+              "cells": [
                 "Mrtvica",
-                1.2,
-                2,
+                5,
+                3,
                 "Južna Morava",
                 "Vladičin Han"
               ]
             },
             {
               "cells": [
-                "Stubline",
-                1.2,
-                3,
-                "Kolubara",
-                "Beograd Obrenovac"
-              ]
-            },
-            {
-              "cells": [
                 "Sibnica",
-                1.5,
-                5,
+                4.4,
+                null,
                 "Kolubara",
                 "Beograd Sopot"
               ]
             },
             {
               "cells": [
-                "Prkosava",
-                9.2,
-                1,
-                "Kolubara",
-                "Lazarevac"
-              ]
-            },
-            {
-              "cells": [
-                "Stepojevac",
-                3.2,
-                3,
-                "Kolubara",
-                "Lazarevac"
-              ]
-            },
-            {
-              "cells": [
                 "Liplje",
-                7.7,
-                2,
+                3,
+                null,
                 "Kolubara",
                 "Ljig"
               ]
@@ -1684,8 +1666,8 @@
             {
               "cells": [
                 "Štavica",
-                7.5,
-                4,
+                5.5,
+                2,
                 "Kolubara",
                 "Ljig"
               ]
@@ -1693,8 +1675,8 @@
             {
               "cells": [
                 "Brežđe",
-                3.5,
-                17,
+                4.8,
+                7,
                 "Kolubara",
                 "Mionica"
               ]
@@ -1702,8 +1684,8 @@
             {
               "cells": [
                 "Pambukovica",
-                3,
-                2,
+                1.5,
+                null,
                 "Kolubara",
                 "Ub"
               ]
@@ -1711,7 +1693,7 @@
             {
               "cells": [
                 "Ub",
-                1.5,
+                2.4,
                 4,
                 "Kolubara",
                 "Ub"
@@ -1720,8 +1702,8 @@
             {
               "cells": [
                 "Lukavac",
-                3.3,
-                3,
+                0.9,
+                1,
                 "Kolubara",
                 "Valjevo"
               ]
@@ -1729,8 +1711,8 @@
             {
               "cells": [
                 "Majinović",
-                2.8,
-                7,
+                4.2,
+                4,
                 "Kolubara",
                 "Valjevo"
               ]
@@ -1738,7 +1720,7 @@
             {
               "cells": [
                 "Kusadak",
-                1.6,
+                2,
                 null,
                 "Kubršnica",
                 "Smederevska Palanka"
@@ -1756,7 +1738,7 @@
             {
               "cells": [
                 "Brodarevo",
-                0.6,
+                1,
                 null,
                 "Lim",
                 "Prijepolje"
@@ -1764,8 +1746,17 @@
             },
             {
               "cells": [
+                "Vitanovac",
+                2.1,
+                null,
+                "Nišava",
+                "Bela Palanka"
+              ]
+            },
+            {
+              "cells": [
                 "Brenica",
-                1.8,
+                4.4,
                 null,
                 "Nišava",
                 "Niš"
@@ -1774,7 +1765,7 @@
             {
               "cells": [
                 "Čamurlija",
-                2.5,
+                0.4,
                 null,
                 "Nišava",
                 "Niš"
@@ -1783,7 +1774,7 @@
             {
               "cells": [
                 "Miljkovac",
-                3.9,
+                6.4,
                 null,
                 "Nišava",
                 "Niš"
@@ -1791,8 +1782,17 @@
             },
             {
               "cells": [
-                "Vranovina",
+                "Vlaole",
                 2.1,
+                null,
+                "Pek",
+                "Majdanpek"
+              ]
+            },
+            {
+              "cells": [
+                "Vranovina",
+                2.6,
                 null,
                 "Raška",
                 "Novi Pazar"
@@ -1801,8 +1801,8 @@
             {
               "cells": [
                 "Melaje",
-                2.3,
-                9,
+                4.2,
+                5,
                 "Raška",
                 "Tutin"
               ]
@@ -1810,8 +1810,8 @@
             {
               "cells": [
                 "Reževiće",
-                1,
-                9,
+                0.5,
+                7,
                 "Raška",
                 "Tutin"
               ]
@@ -1819,7 +1819,7 @@
             {
               "cells": [
                 "Bjeluša",
-                null,
+                3.7,
                 8,
                 "Rzav",
                 "Arilje"
@@ -1828,7 +1828,7 @@
             {
               "cells": [
                 "Bogatić",
-                2.6,
+                2.8,
                 null,
                 "Sava",
                 "Bogatić"
@@ -1837,7 +1837,7 @@
             {
               "cells": [
                 "Mačv Pričinović",
-                1.3,
+                5.7,
                 null,
                 "Sava",
                 "Bogatić"
@@ -1846,7 +1846,7 @@
             {
               "cells": [
                 "Lipolist",
-                3.6,
+                1.8,
                 null,
                 "Sava",
                 "Šabac"
@@ -1855,7 +1855,7 @@
             {
               "cells": [
                 "Varna",
-                2.1,
+                1.4,
                 null,
                 "Sava",
                 "Šabac"
@@ -1864,7 +1864,7 @@
             {
               "cells": [
                 "Ljuba",
-                3.7,
+                2,
                 null,
                 "Sava",
                 "Šid"
@@ -1873,7 +1873,7 @@
             {
               "cells": [
                 "Šid",
-                2.7,
+                3,
                 null,
                 "Sava",
                 "Šid"
@@ -1882,8 +1882,8 @@
             {
               "cells": [
                 "Donje Crniljevo",
-                3.4,
-                1,
+                1.4,
+                null,
                 "Tamnava",
                 "Vladimirci"
               ]
@@ -1891,25 +1891,25 @@
             {
               "cells": [
                 "Kaona",
-                2.8,
-                1,
+                0.8,
+                null,
                 "Tamnava",
                 "Vladimirci"
               ]
             },
             {
               "cells": [
-                "Podgorac",
-                0.4,
+                "Donja Kamenica",
+                1,
                 null,
                 "Timok",
-                "Boljevac"
+                "Knjaževac"
               ]
             },
             {
               "cells": [
-                "Vina",
-                0.2,
+                "Papratna G.Kamen",
+                1,
                 null,
                 "Timok",
                 "Knjaževac"
@@ -1919,7 +1919,7 @@
               "cells": [
                 "Popovica",
                 null,
-                6,
+                2,
                 "Timok",
                 "Negotin"
               ]
@@ -1927,7 +1927,7 @@
             {
               "cells": [
                 "Niševac",
-                2.3,
+                0.3,
                 null,
                 "Timok",
                 "Svrljig"
@@ -1935,17 +1935,17 @@
             },
             {
               "cells": [
-                "Svrljig",
-                1.6,
+                "Vratarnica",
+                0.4,
                 null,
                 "Timok",
-                "Svrljig"
+                "Zaječar"
               ]
             },
             {
               "cells": [
                 "Bačko Gradište",
-                7.7,
+                4.6,
                 null,
                 "Tisa",
                 "Bečej"
@@ -1954,7 +1954,7 @@
             {
               "cells": [
                 "Kula",
-                7,
+                4,
                 null,
                 "Tisa",
                 "Kula"
@@ -1963,7 +1963,7 @@
             {
               "cells": [
                 "Lipar",
-                8,
+                6,
                 null,
                 "Tisa",
                 "Kula"
@@ -1972,7 +1972,7 @@
             {
               "cells": [
                 "Bajmok",
-                3.7,
+                3.1,
                 null,
                 "Tisa",
                 "Subotica"
@@ -1981,7 +1981,7 @@
             {
               "cells": [
                 "Subotica",
-                3.3,
+                2.9,
                 null,
                 "Tisa",
                 "Subotica"
@@ -1989,8 +1989,17 @@
             },
             {
               "cells": [
+                "Temerin",
+                4.5,
+                null,
+                "Tisa",
+                "Temerin"
+              ]
+            },
+            {
+              "cells": [
                 "Lok",
-                6.7,
+                3.7,
                 null,
                 "Tisa",
                 "Titel"
@@ -1999,7 +2008,7 @@
             {
               "cells": [
                 "Mošorin",
-                7.3,
+                2.9,
                 null,
                 "Tisa",
                 "Titel"
@@ -2008,7 +2017,7 @@
             {
               "cells": [
                 "Aradac",
-                7.5,
+                0.6,
                 null,
                 "Tisa",
                 "Zrenjanin"
@@ -2017,7 +2026,7 @@
             {
               "cells": [
                 "Crna Bara",
-                4.8,
+                1.5,
                 null,
                 "Tise",
                 "Čoka"
@@ -2026,7 +2035,7 @@
             {
               "cells": [
                 "Ostojićevo",
-                7.1,
+                3,
                 null,
                 "Tise",
                 "Čoka"
@@ -2035,7 +2044,7 @@
             {
               "cells": [
                 "Bašaid",
-                2.1,
+                9.2,
                 null,
                 "Tise",
                 "Kikinda"
@@ -2044,7 +2053,7 @@
             {
               "cells": [
                 "Mokrin",
-                6.1,
+                1.8,
                 null,
                 "Tise",
                 "Kikinda"
@@ -2053,8 +2062,8 @@
             {
               "cells": [
                 "Barbatovac",
-                null,
-                3,
+                5,
+                2,
                 "Toplica",
                 "Blace"
               ]
@@ -2062,8 +2071,8 @@
             {
               "cells": [
                 "Pridvorica",
-                2.3,
-                3,
+                4.5,
+                1,
                 "Toplica",
                 "Blace"
               ]
@@ -2071,8 +2080,8 @@
             {
               "cells": [
                 "Donja Bresnica",
-                2.4,
-                5,
+                6.6,
+                2,
                 "Toplica",
                 "Prokuplje"
               ]
@@ -2080,8 +2089,8 @@
             {
               "cells": [
                 "Velika Plana",
-                5.5,
-                5,
+                6.5,
+                null,
                 "Toplica",
                 "Prokuplje"
               ]
@@ -2089,16 +2098,34 @@
             {
               "cells": [
                 "Ponorac",
-                0.1,
-                6,
+                0.5,
+                7,
                 "Uvac",
                 "Sjenica"
               ]
             },
             {
               "cells": [
+                "Brestovo",
+                7.6,
+                null,
+                "Velika Morava",
+                "Despotovac"
+              ]
+            },
+            {
+              "cells": [
+                "Despotovac",
+                8.4,
+                null,
+                "Velika Morava",
+                "Despotovac"
+              ]
+            },
+            {
+              "cells": [
                 "Strmosten",
-                2.3,
+                8.1,
                 null,
                 "Velika Morava",
                 "Despotovac"
@@ -2107,7 +2134,7 @@
             {
               "cells": [
                 "Glogovac",
-                1,
+                11,
                 null,
                 "Velika Morava",
                 "Jagodina"
@@ -2116,8 +2143,8 @@
             {
               "cells": [
                 "Knić",
-                0.7,
-                1,
+                1.6,
+                null,
                 "Velika Morava",
                 "Knić"
               ]
@@ -2125,8 +2152,8 @@
             {
               "cells": [
                 "Botunje",
-                4.5,
-                1,
+                3.2,
+                null,
                 "Velika Morava",
                 "Kragujevac"
               ]
@@ -2134,16 +2161,25 @@
             {
               "cells": [
                 "Ilićevo",
-                1.1,
-                2,
+                1.6,
+                null,
                 "Velika Morava",
                 "Kragujevac"
               ]
             },
             {
               "cells": [
+                "Krežbinac",
+                5.2,
+                null,
+                "Velika Morava",
+                "Paraćin"
+              ]
+            },
+            {
+              "cells": [
                 "Trešnjevica",
-                0.5,
+                9,
                 null,
                 "Velika Morava",
                 "Paraćin"
@@ -2152,7 +2188,7 @@
             {
               "cells": [
                 "Rača KG",
-                1,
+                5,
                 null,
                 "Velika Morava",
                 "Rača"
@@ -2161,7 +2197,7 @@
             {
               "cells": [
                 "Gložane",
-                2,
+                4.5,
                 null,
                 "Velika Morava",
                 "Svilajnac"
@@ -2170,7 +2206,7 @@
             {
               "cells": [
                 "Roćevac",
-                2,
+                6.1,
                 null,
                 "Velika Morava",
                 "Svilajnac"
@@ -2179,7 +2215,7 @@
             {
               "cells": [
                 "Varvarin",
-                1.3,
+                3.1,
                 null,
                 "Velika Morava",
                 "Varvarin"
@@ -2188,7 +2224,7 @@
             {
               "cells": [
                 "Krnjevo",
-                0.8,
+                1.8,
                 null,
                 "Velika Morava",
                 "Velika Plana"
@@ -2197,8 +2233,8 @@
             {
               "cells": [
                 "Golemo Selo",
-                null,
-                2,
+                3,
+                1,
                 "Veternica",
                 "Vranje"
               ]
@@ -2206,7 +2242,7 @@
             {
               "cells": [
                 "Donji Stupanj",
-                1.8,
+                1.4,
                 null,
                 "Zapadna Morava",
                 "Aleksandrovac"
@@ -2215,8 +2251,8 @@
             {
               "cells": [
                 "Pleš",
-                3.1,
-                7,
+                3.7,
+                5,
                 "Zapadna Morava",
                 "Aleksandrovac"
               ]
@@ -2224,25 +2260,16 @@
             {
               "cells": [
                 "Vlajkovci",
-                1,
-                5,
+                1.5,
+                4,
                 "Zapadna Morava",
                 "Brus"
               ]
             },
             {
               "cells": [
-                "Katrga",
-                9.5,
-                1,
-                "Zapadna Morava",
-                "Čačak"
-              ]
-            },
-            {
-              "cells": [
                 "Mojsinje",
-                4,
+                6,
                 null,
                 "Zapadna Morava",
                 "Čačak"
@@ -2251,8 +2278,8 @@
             {
               "cells": [
                 "Koštunići",
+                6.7,
                 null,
-                2,
                 "Zapadna Morava",
                 "Gornji Milanovac"
               ]
@@ -2260,7 +2287,7 @@
             {
               "cells": [
                 "Bjeloperica",
-                1.5,
+                0.5,
                 1,
                 "Zapadna Morava",
                 "Kosjerić"
@@ -2269,8 +2296,8 @@
             {
               "cells": [
                 "Godačica",
-                4.1,
-                4,
+                4.5,
+                2,
                 "Zapadna Morava",
                 "Kraljevo"
               ]
@@ -2278,7 +2305,7 @@
             {
               "cells": [
                 "Brana Ćelije",
-                0.5,
+                4.1,
                 null,
                 "Zapadna Morava",
                 "Kruševac"
@@ -2287,7 +2314,7 @@
             {
               "cells": [
                 "Ribare",
-                2.8,
+                3.1,
                 8,
                 "Zapadna Morava",
                 "Kruševac"
@@ -2296,8 +2323,8 @@
             {
               "cells": [
                 "Duškovci",
-                2,
-                8,
+                1.7,
+                6,
                 "Zapadna Morava",
                 "Požega"
               ]
@@ -2305,8 +2332,8 @@
             {
               "cells": [
                 "Skržuti",
-                1.5,
-                6,
+                1.3,
+                4,
                 "Zapadna Morava",
                 "Užice"
               ]
@@ -2320,12 +2347,13 @@
     {
       "id": "sneg",
       "sourceUrl": "https://www.hidmet.gov.rs/latin/osmotreni/sneg.php",
-      "fetchedAt": "2026-12-10T22:54:16.822Z",
-      "lastAttemptAt": "2026-12-10T22:54:16.822Z",
+      "fetchedAt": "2026-12-11T12:04:45.242Z",
+      "lastAttemptAt": "2026-12-11T12:04:45.242Z",
       "status": "ok",
       "issuedAt": null,
-      "observedAt": "2026-12-10T18:00:00.000Z",
+      "observedAt": "2026-12-11T06:00:00.000Z",
       "validDates": [
+        "2026-12-11",
         "2026-12-10"
       ],
       "noteSr": "Svaka kolona ima svoj datum i termin u UTC. Prazno polje znači da podatak nije objavljen; ne znači da snega nema. Datum starog izveštaja se ne menja pri preuzimanju.",
@@ -2343,14 +2371,14 @@
               "kind": "text"
             },
             {
-              "sr": "00:00 UTC · 10.12.2026",
-              "en": "00:00 UTC · 10.12.2026",
+              "sr": "00:00 UTC · 11.12.2026",
+              "en": "00:00 UTC · 11.12.2026",
               "unit": "cm",
               "kind": "number"
             },
             {
-              "sr": "06:00 UTC · 10.12.2026",
-              "en": "06:00 UTC · 10.12.2026",
+              "sr": "06:00 UTC · 11.12.2026",
+              "en": "06:00 UTC · 11.12.2026",
               "unit": "cm",
               "kind": "number"
             },
@@ -2425,8 +2453,8 @@
             {
               "cells": [
                 "Loznica",
-                4,
-                3,
+                null,
+                null,
                 1,
                 null
               ]
@@ -2443,7 +2471,7 @@
             {
               "cells": [
                 "Valjevo",
-                5,
+                4,
                 4,
                 4,
                 4
@@ -2462,7 +2490,7 @@
               "cells": [
                 "Kragujevac",
                 null,
-                2,
+                null,
                 1,
                 null
               ]
@@ -2489,7 +2517,7 @@
               "cells": [
                 "Crni Vrh",
                 null,
-                17,
+                19,
                 18,
                 20
               ]
@@ -2507,7 +2535,7 @@
               "cells": [
                 "Zlatibor",
                 null,
-                14,
+                15,
                 15,
                 15
               ]
@@ -2515,8 +2543,8 @@
             {
               "cells": [
                 "Sjenica",
-                9,
-                9,
+                7,
+                7,
                 8,
                 7
               ]
@@ -2524,8 +2552,8 @@
             {
               "cells": [
                 "Požega",
-                3,
-                3,
+                null,
+                2,
                 3,
                 2
               ]
@@ -2533,8 +2561,8 @@
             {
               "cells": [
                 "Kraljevo",
-                1,
-                1,
+                null,
+                null,
                 null,
                 null
               ]
@@ -2542,8 +2570,8 @@
             {
               "cells": [
                 "Kopaonik",
-                5,
-                11,
+                null,
+                25,
                 23,
                 25
               ]
@@ -2552,7 +2580,7 @@
               "cells": [
                 "Kuršumlija",
                 null,
-                3,
+                null,
                 2,
                 null
               ]
@@ -2615,7 +2643,7 @@
               "cells": [
                 "Vranje",
                 null,
-                null,
+                4,
                 5,
                 4
               ]
@@ -2629,11 +2657,11 @@
     {
       "id": "evropa",
       "sourceUrl": "https://www.hidmet.gov.rs/latin/osmotreni/evropa.php",
-      "fetchedAt": "2026-12-10T22:54:17.018Z",
-      "lastAttemptAt": "2026-12-10T22:54:17.018Z",
+      "fetchedAt": "2026-12-11T12:04:45.451Z",
+      "lastAttemptAt": "2026-12-11T12:04:45.451Z",
       "status": "ok",
       "issuedAt": null,
-      "observedAt": "2026-12-10T22:00:00.000Z",
+      "observedAt": "2026-12-11T10:00:00.000Z",
       "validDates": [],
       "noteSr": "",
       "noteEn": "",
@@ -2683,7 +2711,7 @@
               "cells": [
                 "Amsterdam",
                 7,
-                1006,
+                1012,
                 "NW",
                 7,
                 null
@@ -2692,7 +2720,7 @@
             {
               "cells": [
                 "Atina",
-                11,
+                14,
                 1014,
                 null,
                 null,
@@ -2702,89 +2730,99 @@
             {
               "cells": [
                 "Banja Luka",
+                6,
+                1005,
+                "N",
                 2,
-                1011,
+                "Slaba kiša"
+              ]
+            },
+            {
+              "cells": [
+                "Bar",
+                11,
+                1010,
                 "NE",
-                1,
-                "Vedro"
+                2,
+                "Slaba kiša"
               ]
             },
             {
               "cells": [
                 "Barselona",
                 9,
-                1021,
-                "NW",
-                4,
+                1019,
+                "N",
+                9,
                 null
               ]
             },
             {
               "cells": [
                 "Beč",
-                7,
-                1003,
-                "W",
                 6,
-                "Umerena kiša"
+                1003,
+                "NW",
+                7,
+                "Pretežno oblačno"
               ]
             },
             {
               "cells": [
                 "Berlin",
-                9,
-                990,
+                1,
+                1002,
                 "W",
-                8,
+                2,
                 null
               ]
             },
             {
               "cells": [
                 "Bolonja",
-                3,
-                1010,
-                null,
-                null,
-                "Pretežno oblačno"
+                1,
+                1007,
+                "NW",
+                2,
+                "Magla"
               ]
             },
             {
               "cells": [
                 "Bon",
-                9,
-                1003,
+                4,
+                1013,
                 "W",
-                6,
+                4,
                 null
               ]
             },
             {
               "cells": [
                 "Bratislava",
-                4,
-                1004,
-                "SW",
-                3,
-                "Slaba kiša"
-              ]
-            },
-            {
-              "cells": [
-                "Brisel",
-                9,
-                1007,
-                "W",
+                6,
+                1003,
+                "NW",
                 6,
                 "Pretežno oblačno"
               ]
             },
             {
               "cells": [
+                "Brisel",
+                4,
+                1015,
+                "W",
+                4,
+                "Pretežno vedro"
+              ]
+            },
+            {
+              "cells": [
                 "Budimpešta",
-                5,
-                1007,
-                "S",
+                6,
+                1001,
+                "SW",
                 2,
                 null
               ]
@@ -2792,119 +2830,119 @@
             {
               "cells": [
                 "Bukurešt",
-                -1,
-                1012,
-                "S",
-                1,
-                null
+                2,
+                1009,
+                "SW",
+                2,
+                "Pretežno oblačno"
               ]
             },
             {
               "cells": [
                 "Cirih",
                 7,
-                1010,
-                "SW",
-                9,
+                1013,
+                "W",
+                5,
                 null
               ]
             },
             {
               "cells": [
                 "Dubrovnik",
-                8,
-                1015,
+                9,
+                1010,
                 "E",
-                3,
-                "Pretežno oblačno"
+                7,
+                "Umerena kiša"
               ]
             },
             {
               "cells": [
                 "Frankfurt",
-                9,
-                1003,
-                "SW",
-                7,
+                5,
+                1012,
+                "W",
+                4,
                 null
               ]
             },
             {
               "cells": [
                 "Helsinki",
-                -2,
-                993,
-                "E",
+                -1,
+                996,
+                "NE",
                 6,
                 "Umeren sneg"
               ]
             },
             {
               "cells": [
-                "Insbruk",
-                2,
+                "Herceg Novi",
+                10,
                 1009,
+                "SE",
+                1,
+                "Umerena kiša"
+              ]
+            },
+            {
+              "cells": [
+                "Insbruk",
+                3,
+                1008,
                 "00",
                 2,
-                "Rosulja (sipeća kiša)"
+                "Slaba kiša"
               ]
             },
             {
               "cells": [
                 "Kairo",
-                13,
-                1024,
-                "S",
-                3,
+                17,
+                1022,
+                "W",
+                2,
                 "Vedro"
               ]
             },
             {
               "cells": [
                 "Kijev",
-                -3,
-                1009,
+                0,
+                1005,
                 "S",
-                2,
-                "Oblačno"
+                5,
+                "Pretežno oblačno"
               ]
             },
             {
               "cells": [
                 "Kopenhagen",
-                1,
-                995,
-                "NW",
-                3,
-                "Vedro"
-              ]
-            },
-            {
-              "cells": [
-                "Krit",
-                15,
-                1015,
-                "SE",
+                -1,
+                998,
+                "W",
                 3,
                 "Delimično oblačno"
               ]
             },
             {
               "cells": [
-                "Larnaka",
-                13,
-                1022,
-                "SW",
-                1,
-                "Pljusak kiše"
+                "Krit",
+                18,
+                1015,
+                "S",
+                4,
+                "Delimično oblačno"
               ]
             },
             {
               "cells": [
                 "Madrid",
-                5,
-                1027,
-                "SE",
+                1,
+                1029,
+                "N",
                 2,
                 null
               ]
@@ -2912,98 +2950,98 @@
             {
               "cells": [
                 "Malta",
-                14,
-                1017,
+                16,
+                1015,
                 "W",
-                3,
+                6,
                 null
               ]
             },
             {
               "cells": [
                 "Milano",
-                3,
-                1010,
-                "NE",
-                1,
+                2,
+                1007,
+                "W",
+                4,
                 "Magla"
               ]
             },
             {
               "cells": [
                 "Minhen",
-                7,
-                1004,
-                "SW",
-                13,
+                3,
+                1010,
+                "NW",
+                4,
                 null
               ]
             },
             {
               "cells": [
                 "Minsk",
-                -2,
-                1000,
-                "SW",
+                -1,
+                994,
+                "S",
                 3,
-                "Pljusak snega"
+                "Jak sneg"
               ]
             },
             {
               "cells": [
                 "Moskva",
                 -5,
-                1010,
+                1012,
                 "SE",
-                1,
+                2,
                 "Umeren sneg"
               ]
             },
             {
               "cells": [
                 "Nica",
-                10,
-                1011,
+                11,
+                1007,
                 null,
                 null,
-                "Oblačno"
+                "Vedro"
               ]
             },
             {
               "cells": [
                 "Nikšić",
-                -1,
-                1017,
-                "S",
-                2,
-                "Pretežno vedro"
+                1,
+                1012,
+                "N",
+                1,
+                "Slaba kiša"
               ]
             },
             {
               "cells": [
                 "Oslo",
-                -10,
+                -2,
                 null,
-                "SW",
-                0,
+                "N",
+                6,
                 null
               ]
             },
             {
               "cells": [
                 "Palermo",
-                12,
-                1017,
-                "S",
-                3,
+                17,
+                1012,
+                "W",
+                10,
                 null
               ]
             },
             {
               "cells": [
                 "Pariz",
-                10,
-                1013,
+                9,
+                1018,
                 null,
                 null,
                 "Pretežno oblačno"
@@ -3011,89 +3049,99 @@
             },
             {
               "cells": [
-                "Podgorica",
-                3,
-                1016,
-                "NE",
-                2,
-                "Pretežno vedro"
-              ]
-            },
-            {
-              "cells": [
-                "Prag",
-                6,
-                997,
-                "SW",
-                8,
+                "Pljevlja",
+                1,
+                null,
+                "N",
+                1,
                 "Oblačno"
               ]
             },
             {
               "cells": [
+                "Podgorica",
+                5,
+                1013,
+                "NW",
+                1,
+                "Slaba kiša"
+              ]
+            },
+            {
+              "cells": [
+                "Prag",
+                1,
+                1005,
+                "W",
+                6,
+                "Pretežno vedro"
+              ]
+            },
+            {
+              "cells": [
                 "Rijeka",
-                9,
-                1010,
+                10,
+                1005,
                 "SE",
-                3,
-                "Pretežno oblačno"
+                2,
+                "Oblačno"
               ]
             },
             {
               "cells": [
                 "Rim",
-                8,
-                1014,
-                "E",
+                16,
+                1005,
+                "W",
+                3,
+                "Pretežno vedro"
+              ]
+            },
+            {
+              "cells": [
+                "Rodos",
+                16,
+                1015,
+                "W",
                 2,
                 "Delimično oblačno"
               ]
             },
             {
               "cells": [
-                "Rodos",
-                15,
-                1017,
-                "S",
-                2,
-                "Pretežno oblačno"
-              ]
-            },
-            {
-              "cells": [
                 "Sankt Peterburg",
-                -2,
+                -3,
                 1001,
                 "E",
                 3,
-                "Pretežno oblačno"
+                "Jak sneg"
               ]
             },
             {
               "cells": [
                 "Segedin",
-                4,
-                1009,
-                "S",
-                4,
+                5,
+                1003,
+                "SW",
+                6,
                 null
               ]
             },
             {
               "cells": [
                 "Skoplje",
-                0,
-                1018,
-                "00",
-                0,
-                "Pretežno oblačno"
+                2,
+                1014,
+                "SE",
+                1,
+                "Oblačno"
               ]
             },
             {
               "cells": [
                 "Sofija",
-                1,
-                1016,
+                0,
+                1014,
                 "S",
                 1,
                 "Pretežno oblačno"
@@ -3103,27 +3151,27 @@
               "cells": [
                 "Solun",
                 4,
-                1015,
+                1013,
                 null,
                 null,
-                "Pretežno vedro"
+                "Delimično oblačno"
               ]
             },
             {
               "cells": [
                 "Split",
-                9,
-                1013,
+                12,
+                1007,
                 "N",
-                2,
+                3,
                 "Pretežno oblačno"
               ]
             },
             {
               "cells": [
                 "Stokholm",
-                0,
-                987,
+                -1,
+                994,
                 "NW",
                 5,
                 null
@@ -3131,42 +3179,22 @@
             },
             {
               "cells": [
-                "Temišvar",
-                4,
-                1011,
-                "S",
-                3,
-                "Oblačno"
-              ]
-            },
-            {
-              "cells": [
-                "Varšava",
-                4,
-                996,
-                "S",
-                3,
-                "Slaba kiša"
-              ]
-            },
-            {
-              "cells": [
                 "Ženeva",
-                8,
-                1015,
-                "S",
-                5,
+                6,
+                1017,
+                "N",
+                1,
                 null
               ]
             },
             {
               "cells": [
                 "Đenova",
-                15,
-                1011,
-                "S",
-                5,
-                "Pretežno oblačno"
+                13,
+                1006,
+                "NE",
+                2,
+                "Vedro"
               ]
             }
           ]
@@ -3178,17 +3206,17 @@
     {
       "id": "srbija",
       "sourceUrl": "https://www.hidmet.gov.rs/latin/prognoza/index.php",
-      "fetchedAt": "2026-12-10T22:54:18.101Z",
-      "lastAttemptAt": "2026-12-10T22:54:18.101Z",
+      "fetchedAt": "2026-12-11T12:04:46.376Z",
+      "lastAttemptAt": "2026-12-11T12:04:46.376Z",
       "status": "ok",
       "issuedAt": null,
       "observedAt": null,
       "validDates": [
-        "2026-12-10",
         "2026-12-11",
-        "2026-12-12"
+        "2026-12-12",
+        "2026-12-13"
       ],
-      "noteSr": "Prognoza ažurirana: 10.12. 14:15. Za prvi dan minimum nije objavljen. Godina datuma bez godine određuje se prema najbližem datumu preuzimanja.",
+      "noteSr": "Prognoza ažurirana: 11.12. 11:00. Za prvi dan minimum nije objavljen. Godina datuma bez godine određuje se prema najbližem datumu preuzimanja.",
       "noteEn": "No minimum is published for the first day. Source dates omit the year; the nearest calendar year to retrieval is used. Check the source for the issue time.",
       "attribution": "RHMZ Srbije",
       "tables": [
@@ -3201,23 +3229,6 @@
               "sr": "Grad",
               "en": "City",
               "kind": "text"
-            },
-            {
-              "sr": "2026-12-10 · maks.",
-              "en": "2026-12-10 · max",
-              "unit": "°C",
-              "kind": "number"
-            },
-            {
-              "sr": "2026-12-10 · pojava",
-              "en": "2026-12-10 · weather",
-              "kind": "condition"
-            },
-            {
-              "sr": "2026-12-11 · min.",
-              "en": "2026-12-11 · min",
-              "unit": "°C",
-              "kind": "number"
             },
             {
               "sr": "2026-12-11 · maks.",
@@ -3246,6 +3257,23 @@
               "sr": "2026-12-12 · pojava",
               "en": "2026-12-12 · weather",
               "kind": "condition"
+            },
+            {
+              "sr": "2026-12-13 · min.",
+              "en": "2026-12-13 · min",
+              "unit": "°C",
+              "kind": "number"
+            },
+            {
+              "sr": "2026-12-13 · maks.",
+              "en": "2026-12-13 · max",
+              "unit": "°C",
+              "kind": "number"
+            },
+            {
+              "sr": "2026-12-13 · pojava",
+              "en": "2026-12-13 · weather",
+              "kind": "condition"
             }
           ],
           "rows": [
@@ -3253,143 +3281,143 @@
               "cells": [
                 "Palić",
                 7,
-                7,
-                2,
-                7,
                 9,
                 -1,
                 5,
-                7
+                10,
+                -1,
+                9,
+                10
               ]
             },
             {
               "cells": [
                 "Novi Sad",
-                7,
-                7,
-                3,
                 9,
                 9,
                 -1,
                 6,
-                7
+                10,
+                -1,
+                10,
+                10
               ]
             },
             {
               "cells": [
                 "Loznica",
                 9,
-                10,
-                2,
-                10,
                 9,
-                0,
-                8,
-                7
-              ]
-            },
-            {
-              "cells": [
-                "Beograd",
-                6,
-                7,
-                5,
-                10,
-                9,
-                0,
-                6,
-                7
-              ]
-            },
-            {
-              "cells": [
-                "Kragujevac",
-                5,
-                8,
                 1,
-                7,
                 8,
-                -1,
-                6,
-                7
-              ]
-            },
-            {
-              "cells": [
-                "Negotin",
-                8,
-                7,
-                -2,
-                7,
                 10,
-                2,
-                8,
+                0,
+                12,
                 10
               ]
             },
             {
               "cells": [
-                "Zlatibor",
-                2,
-                14,
-                -1,
+                "Beograd",
+                9,
+                9,
+                1,
+                6,
+                10,
+                1,
+                10,
+                10
+              ]
+            },
+            {
+              "cells": [
+                "Kragujevac",
+                7,
+                8,
+                0,
+                6,
+                7,
+                0,
+                10,
+                4
+              ]
+            },
+            {
+              "cells": [
+                "Negotin",
                 5,
+                10,
+                1,
+                7,
+                10,
+                1,
+                9,
+                4
+              ]
+            },
+            {
+              "cells": [
+                "Zlatibor",
+                4,
                 13,
                 -4,
-                0,
-                14
+                -1,
+                7,
+                -5,
+                3,
+                4
               ]
             },
             {
               "cells": [
                 "Kraljevo",
-                4,
-                7,
-                -2,
                 5,
                 8,
-                0,
-                6,
-                7
+                -1,
+                5,
+                7,
+                -1,
+                8,
+                4
               ]
             },
             {
               "cells": [
                 "Kopaonik",
-                -3,
-                15,
-                -5,
-                -1,
+                -2,
                 14,
-                -8,
+                -9,
+                -7,
+                14,
+                -11,
                 -5,
-                14
+                4
               ]
             },
             {
               "cells": [
                 "Niš",
-                4,
+                7,
                 8,
                 0,
-                8,
-                8,
-                -2,
                 5,
-                7
+                7,
+                -1,
+                6,
+                4
               ]
             },
             {
               "cells": [
                 "Priština",
                 3,
-                10,
-                -3,
-                3,
                 8,
                 -2,
-                4,
-                7
+                3,
+                14,
+                -4,
+                5,
+                4
               ]
             }
           ]
@@ -3401,15 +3429,15 @@
     {
       "id": "uv-indeks",
       "sourceUrl": "https://www.hidmet.gov.rs/latin/prognoza/uv1.php",
-      "fetchedAt": "2026-12-10T22:54:18.350Z",
-      "lastAttemptAt": "2026-12-10T22:54:18.350Z",
+      "fetchedAt": "2026-12-11T12:04:46.701Z",
+      "lastAttemptAt": "2026-12-11T12:04:46.701Z",
       "status": "ok",
       "issuedAt": null,
       "observedAt": null,
       "validDates": [
-        "2026-12-10",
         "2026-12-11",
-        "2026-12-12"
+        "2026-12-12",
+        "2026-12-13"
       ],
       "noteSr": "UV indeks je bezdimenziona veličina: 0–2 nizak, 3–5 umeren, 6–7 visok, 8–10 vrlo visok, 11+ ekstreman. Izvor podataka DWD, objavljeno na RHMZ-u. Vreme izdavanja nije navedeno.",
       "noteEn": "The UV index is dimensionless: 0–2 low, 3–5 moderate, 6–7 high, 8–10 very high, 11+ extreme. Data: DWD, published by RHMZ. Issue time is not stated.",
@@ -3426,12 +3454,6 @@
               "kind": "text"
             },
             {
-              "sr": "2026-12-10",
-              "en": "2026-12-10",
-              "unit": "UV",
-              "kind": "number"
-            },
-            {
               "sr": "2026-12-11",
               "en": "2026-12-11",
               "unit": "UV",
@@ -3440,6 +3462,12 @@
             {
               "sr": "2026-12-12",
               "en": "2026-12-12",
+              "unit": "UV",
+              "kind": "number"
+            },
+            {
+              "sr": "2026-12-13",
+              "en": "2026-12-13",
               "unit": "UV",
               "kind": "number"
             }
@@ -3464,16 +3492,16 @@
             {
               "cells": [
                 "Novi Sad",
-                1,
                 0,
+                1,
                 1
               ]
             },
             {
               "cells": [
                 "Zrenjanin",
-                1,
                 0,
+                1,
                 1
               ]
             },
@@ -3481,23 +3509,23 @@
               "cells": [
                 "Kikinda",
                 0,
-                0,
+                1,
                 1
               ]
             },
             {
               "cells": [
                 "B. Karlovac",
-                1,
                 0,
+                1,
                 1
               ]
             },
             {
               "cells": [
                 "Vršac",
-                1,
                 0,
+                1,
                 1
               ]
             },
@@ -3512,8 +3540,8 @@
             {
               "cells": [
                 "S. Mitrovica",
-                1,
                 0,
+                1,
                 1
               ]
             },
@@ -3528,8 +3556,8 @@
             {
               "cells": [
                 "Beograd",
-                1,
                 0,
+                1,
                 1
               ]
             },
@@ -3570,7 +3598,7 @@
                 "Sjenica",
                 1,
                 1,
-                1
+                2
               ]
             },
             {
@@ -3594,7 +3622,7 @@
                 "Kopaonik",
                 1,
                 1,
-                1
+                2
               ]
             },
             {
@@ -3642,7 +3670,7 @@
                 "Peć",
                 1,
                 1,
-                1
+                2
               ]
             },
             {
@@ -3650,7 +3678,7 @@
                 "Prizren",
                 1,
                 1,
-                1
+                2
               ]
             },
             {
@@ -3678,33 +3706,20 @@
     {
       "id": "bioprognoza",
       "sourceUrl": "https://www.hidmet.gov.rs/latin/prognoza/bioprognoza.php",
-      "fetchedAt": "2026-12-10T22:54:18.542Z",
-      "lastAttemptAt": "2026-12-10T22:54:18.542Z",
+      "fetchedAt": "2026-12-11T12:04:46.902Z",
+      "lastAttemptAt": "2026-12-11T12:04:46.902Z",
       "status": "ok",
       "issuedAt": null,
       "observedAt": null,
       "validDates": [
-        "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
       "noteSr": "Izvorni tekst RHMZ-a na srpskom jeziku. Datum važenja je naveden uz svaki izveštaj; vreme izdavanja nije zasebno potvrđeno.",
       "noteEn": "Each forecast has a validity date; an independent issue time has not been verified. Where available, the English view displays a reviewed summary or the separately published official English edition.",
       "attribution": "RHMZ Srbije",
       "tables": [],
       "text": [
-        {
-          "heading": "Biometeorološka prognoza za Srbiju za: 10.12.2026. - ČETVRTAK",
-          "body": "Biometeorološke prilike mogu uticati nepovolјno na većinu hronično obolelih, a naročito na cerebrovaskularne bolesnike i astmatičare. Reumatski bolovi i razdražlјivost su moguće meteoropatske reakcije. Preporučuje se odevanje u skladu sa očekivanim dnevnim temperaturama vazduha, kao i dodatan oprez svim učesnicima u saobraćaju.",
-          "date": "2026-12-10",
-          "english": {
-            "heading": "Biometeorological forecast: 10.12.2026. - THURSDAY",
-            "body": "Biometeorological conditions may unfavorably affect most of chronically sick, especially cerebrovascular patients and asthmatics. Rheumatic pains and irritability are the possible meteoropathic reactions. Dressing appropriately in line with the expected temperatures and additional caution to all participants in traffic are recommended.",
-            "kind": "official-edition",
-            "sourceUrl": "https://www.hidmet.gov.rs/eng/prognoza/bioprognoza.php",
-            "checkedAt": "2026-12-10T22:54:18.728Z",
-            "sourceHash": null
-          }
-        },
         {
           "heading": "Biometeorološka prognoza za Srbiju za: 11.12.2026. - PETAK",
           "body": "Očekuje se nešto povolјnija biometeorološka situacija koja će doprineti smanjenju tegoba kod hroničnih bolesnika. Oprez se savetuje osobama sa respiratornim obolјenjima i reumatičarima. Kod meteoropata mogući su razdražlјivost i umor.",
@@ -3714,7 +3729,20 @@
             "body": "A somewhat more favorable biometeorological situation is expected, which will help alleviate symptoms in those with chronic conditions. Caution is advised for individuals with respiratory ailments and those suffering from rheumatic conditions. Those sensitive to weather changes may experience irritability and fatigue.",
             "kind": "official-edition",
             "sourceUrl": "https://www.hidmet.gov.rs/eng/prognoza/bioprognoza.php",
-            "checkedAt": "2026-12-10T22:54:18.728Z",
+            "checkedAt": "2026-12-11T12:04:47.104Z",
+            "sourceHash": null
+          }
+        },
+        {
+          "heading": "Biometeorološka prognoza za Srbiju za: 12.12.2026. - SUBOTA",
+          "body": "Biometeorološke prilike mogu nepovolјno uticati na nervno labilne osobe, kao i na kardiovaskularne bilesnike. Meteoropatske reakcije se očekuju u vidu neraspoloženja i pospanosti. U saobraćaju je neophodan dodatni oprez.",
+          "date": "2026-12-12",
+          "english": {
+            "heading": "Biometeorological forecast: 12.12.2026. - SATURDAY",
+            "body": "Biometeorological conditions may have an adverse effect on individuals with a sensitive nervous system, as well as on those with cardiovascular conditions. Weather-related reactions, such as low mood and drowsiness, are expected. Extra caution is advised in traffic.",
+            "kind": "official-edition",
+            "sourceUrl": "https://www.hidmet.gov.rs/eng/prognoza/bioprognoza.php",
+            "checkedAt": "2026-12-11T12:04:47.104Z",
             "sourceHash": null
           }
         }
@@ -3724,13 +3752,13 @@
     {
       "id": "dnevni-vodostaji",
       "sourceUrl": "https://www.hidmet.gov.rs/latin/osmotreni/stanje_voda.php",
-      "fetchedAt": "2026-12-10T22:54:19.050Z",
-      "lastAttemptAt": "2026-12-10T22:54:19.050Z",
+      "fetchedAt": "2026-12-11T12:04:47.449Z",
+      "lastAttemptAt": "2026-12-11T12:04:47.449Z",
       "status": "ok",
-      "issuedAt": "2026-12-10T08:03:13.000Z",
-      "observedAt": "2026-12-10T06:00:00.000Z",
+      "issuedAt": "2026-12-11T08:03:39.000Z",
+      "observedAt": "2026-12-11T06:00:00.000Z",
       "validDates": [
-        "2026-12-10"
+        "2026-12-11"
       ],
       "noteSr": "Dnevna očitavanja u terminu navedenom u izvornom izveštaju. Ovo je odvojen proizvod od automatskih stanica. Proticaj u m³/s; vodostaj i dnevna promena u cm.",
       "noteEn": "Daily readings at the source report time. This product is separate from automatic stations. Discharge is in m³/s; stage and daily change are in cm.",
@@ -3786,10 +3814,10 @@
               "cells": [
                 "BEZDAN",
                 "DUNAV",
-                -104,
-                -8,
-                890,
-                3.2,
+                -113,
+                -9,
+                860,
+                3.5,
                 "стагнација"
               ],
               "href": "https://www.hidmet.gov.rs/latin/hidrologija/izvestajne/prognoza.php?hm_id=42010"
@@ -3798,10 +3826,10 @@
               "cells": [
                 "APATIN",
                 "DUNAV",
-                -45,
-                -5,
+                -54,
+                -9,
                 null,
-                2.9,
+                3.5,
                 "стагнација"
               ],
               "href": "https://www.hidmet.gov.rs/latin/hidrologija/izvestajne/prognoza.php?hm_id=42015"
@@ -3810,9 +3838,9 @@
               "cells": [
                 "BOGOJEVO",
                 "DUNAV",
-                -49,
-                -2,
-                1130,
+                -56,
+                -7,
+                1100,
                 null,
                 "стагнација"
               ],
@@ -3822,10 +3850,10 @@
               "cells": [
                 "BAČKA PALANKA",
                 "DUNAV",
-                -27,
-                -1,
+                -31,
+                -4,
                 null,
-                2.9,
+                3,
                 "стагнација"
               ],
               "href": "https://www.hidmet.gov.rs/latin/hidrologija/izvestajne/prognoza.php?hm_id=42030"
@@ -3834,10 +3862,10 @@
               "cells": [
                 "NOVI SAD",
                 "DUNAV",
-                -13,
-                -1,
-                1150,
-                3.1,
+                -16,
+                -3,
+                1120,
+                3.2,
                 "стагнација"
               ],
               "href": "https://www.hidmet.gov.rs/latin/hidrologija/izvestajne/prognoza.php?hm_id=42035"
@@ -3846,7 +3874,7 @@
               "cells": [
                 "SLANKAMEN",
                 "DUNAV",
-                98,
+                92,
                 -6,
                 null,
                 3.1,
@@ -3858,10 +3886,10 @@
               "cells": [
                 "ZEMUN",
                 "DUNAV",
-                216,
-                3,
+                211,
+                -5,
                 null,
-                3.5,
+                3.6,
                 "стагнација"
               ],
               "href": "https://www.hidmet.gov.rs/latin/hidrologija/izvestajne/prognoza.php?hm_id=42045"
@@ -3870,8 +3898,8 @@
               "cells": [
                 "PANČEVO",
                 "DUNAV",
-                252,
-                3,
+                248,
+                -4,
                 null,
                 null,
                 "стагнација"
@@ -3882,9 +3910,9 @@
               "cells": [
                 "SMEDEREVO",
                 "DUNAV",
-                440,
-                2,
-                2740,
+                439,
+                -1,
+                2690,
                 null,
                 "стагнација"
               ],
@@ -3894,8 +3922,8 @@
               "cells": [
                 "BANATSKA PALANKA",
                 "DUNAV",
-                674,
-                1,
+                676,
+                2,
                 null,
                 null,
                 "-"
@@ -3906,8 +3934,8 @@
               "cells": [
                 "VELIKO GRADIŠTE",
                 "DUNAV",
-                738,
-                -4,
+                741,
+                3,
                 null,
                 null,
                 "-"
@@ -3918,8 +3946,8 @@
               "cells": [
                 "PRAHOVO",
                 "DUNAV",
-                26,
-                -4,
+                37,
+                11,
                 null,
                 null,
                 "-"
@@ -3930,10 +3958,10 @@
               "cells": [
                 "NOVI KNEŽEVAC",
                 "TISA",
-                163,
-                -2,
-                null,
+                166,
                 3,
+                null,
+                2.8,
                 "стагнација"
               ],
               "href": "https://www.hidmet.gov.rs/latin/hidrologija/izvestajne/prognoza.php?hm_id=44010"
@@ -3942,10 +3970,10 @@
               "cells": [
                 "SENTA",
                 "TISA",
-                232,
-                -1,
-                326,
-                3.4,
+                233,
+                1,
+                330,
+                3.8,
                 "стагнација"
               ],
               "href": "https://www.hidmet.gov.rs/latin/hidrologija/izvestajne/prognoza.php?hm_id=44020"
@@ -3966,8 +3994,8 @@
               "cells": [
                 "TITEL",
                 "TISA",
-                94,
-                -2,
+                88,
+                -6,
                 null,
                 null,
                 "стагнација"
@@ -3990,11 +4018,11 @@
               "cells": [
                 "JAMENA",
                 "SAVA",
-                348,
-                -13,
-                707,
+                339,
+                -9,
+                682,
                 null,
-                "опадање"
+                "стагнација"
               ],
               "href": "https://www.hidmet.gov.rs/latin/hidrologija/izvestajne/bezprognoza.php?hm_id=45084"
             },
@@ -4002,11 +4030,11 @@
               "cells": [
                 "SREMSKA MITROVICA",
                 "SAVA",
-                205,
-                -9,
-                1140,
+                198,
+                -7,
+                1100,
                 null,
-                "опадање"
+                "стагнација"
               ],
               "href": "https://www.hidmet.gov.rs/latin/hidrologija/izvestajne/prognoza.php?hm_id=45090"
             },
@@ -4014,11 +4042,11 @@
               "cells": [
                 "ŠABAC",
                 "SAVA",
-                86,
-                -3,
+                77,
+                -9,
                 null,
-                5.3,
-                "опадање"
+                5.4,
+                "стагнација"
               ],
               "href": "https://www.hidmet.gov.rs/latin/hidrologija/izvestajne/prognoza.php?hm_id=45094"
             },
@@ -4026,10 +4054,10 @@
               "cells": [
                 "BEOGRAD",
                 "SAVA",
-                175,
-                3,
+                170,
+                -5,
                 null,
-                5,
+                5.2,
                 "стагнација"
               ],
               "href": "https://www.hidmet.gov.rs/latin/hidrologija/izvestajne/prognoza.php?hm_id=45099"
@@ -4038,9 +4066,9 @@
               "cells": [
                 "RADALJ",
                 "DRINA",
-                143,
-                -42,
-                290,
+                190,
+                47,
+                467,
                 null,
                 "-"
               ],
@@ -4050,10 +4078,10 @@
               "cells": [
                 "PRIJEPOLJE",
                 "LIM",
-                60,
+                58,
                 -2,
-                56,
-                4.2,
+                54,
+                5.1,
                 "-"
               ],
               "href": "https://www.hidmet.gov.rs/latin/hidrologija/izvestajne/bezprognoza.php?hm_id=45837"
@@ -4062,9 +4090,9 @@
               "cells": [
                 "LEŠNICA",
                 "JADAR",
-                1,
-                0,
-                3.85,
+                -15,
+                -16,
+                2,
                 null,
                 "-"
               ],
@@ -4074,9 +4102,9 @@
               "cells": [
                 "VALJEVO",
                 "KOLUBARA",
-                8,
-                -1,
-                0.169,
+                14,
+                6,
+                0.497,
                 null,
                 "-"
               ],
@@ -4086,9 +4114,9 @@
               "cells": [
                 "SLOVAC",
                 "KOLUBARA",
-                102,
-                0,
-                1.98,
+                117,
+                15,
+                null,
                 null,
                 "-"
               ],
@@ -4098,10 +4126,10 @@
               "cells": [
                 "BELI BROD",
                 "KOLUBARA",
-                7,
-                1,
-                2.98,
-                2.8,
+                22,
+                15,
+                5.76,
+                3.4,
                 "-"
               ],
               "href": "https://www.hidmet.gov.rs/latin/hidrologija/izvestajne/opseg.php?hm_id=45910"
@@ -4110,10 +4138,10 @@
               "cells": [
                 "DRAŽEVAC",
                 "KOLUBARA",
-                67,
-                -1,
+                72,
+                5,
                 null,
-                3.2,
+                3.6,
                 "-"
               ],
               "href": "https://www.hidmet.gov.rs/latin/hidrologija/izvestajne/bezprognoza.php?hm_id=45920"
@@ -4122,9 +4150,9 @@
               "cells": [
                 "BOGOVAĐA",
                 "LJIG",
-                62,
-                1,
-                0.108,
+                109,
+                47,
+                1.75,
                 null,
                 "-"
               ],
@@ -4134,9 +4162,9 @@
               "cells": [
                 "KOCELJEVA",
                 "TAMNAVA",
-                33,
-                1,
-                1.42,
+                37,
+                4,
+                1.64,
                 null,
                 "-"
               ],
@@ -4146,10 +4174,10 @@
               "cells": [
                 "ĆEMANOV MOST",
                 "TAMNAVA",
-                55,
-                0,
-                1.31,
-                0,
+                58,
+                3,
+                1.45,
+                0.1,
                 "-"
               ],
               "href": "https://www.hidmet.gov.rs/latin/hidrologija/izvestajne/bezprognoza.php?hm_id=45917"
@@ -4158,10 +4186,10 @@
               "cells": [
                 "JAŠA TOMIĆ",
                 "TAMIŠ",
-                66,
-                2,
-                6.1,
-                1.4,
+                72,
+                6,
+                7.5,
+                1.6,
                 "стагнација"
               ],
               "href": "https://www.hidmet.gov.rs/latin/hidrologija/izvestajne/bezprognoza.php?hm_id=42401"
@@ -4170,8 +4198,8 @@
               "cells": [
                 "SEČANJ",
                 "TAMIŠ",
-                252,
-                1,
+                254,
+                2,
                 null,
                 null,
                 "стагнација"
@@ -4182,9 +4210,9 @@
               "cells": [
                 "VARVARIN",
                 "VELIKA MORAVA",
-                -159,
-                0,
-                113,
+                -156,
+                3,
+                118,
                 null,
                 "пораст"
               ],
@@ -4194,10 +4222,10 @@
               "cells": [
                 "ĆUPRIJA",
                 "VELIKA MORAVA",
-                -67,
-                12,
+                -63,
+                4,
                 null,
-                3,
+                3.6,
                 "пораст"
               ],
               "href": "https://www.hidmet.gov.rs/latin/hidrologija/izvestajne/prognoza.php?hm_id=47030"
@@ -4206,11 +4234,11 @@
               "cells": [
                 "BAGRDAN",
                 "VELIKA MORAVA",
-                18,
-                15,
-                115,
+                21,
+                3,
+                120,
                 null,
-                "стагнација"
+                "пораст"
               ],
               "href": "https://www.hidmet.gov.rs/latin/hidrologija/izvestajne/prognoza.php?hm_id=47040"
             },
@@ -4218,8 +4246,8 @@
               "cells": [
                 "LJUBIČEVSKI MOST",
                 "VELIKA MORAVA",
-                -364,
-                0,
+                -361,
+                3,
                 null,
                 null,
                 "стагнација"
@@ -4230,9 +4258,9 @@
               "cells": [
                 "MAJUR",
                 "LUGOMIR",
-                30,
-                0,
-                0.32,
+                31,
+                1,
+                0.382,
                 null,
                 "-"
               ],
@@ -4243,7 +4271,7 @@
                 "SMEDEREVSKA PALANKA",
                 "JASENICA",
                 54,
-                1,
+                0,
                 0.452,
                 null,
                 "-"
@@ -4254,8 +4282,8 @@
               "cells": [
                 "SMEDEREVSKA PALANKA",
                 "KUBRŠNICA",
-                74,
-                0,
+                75,
+                1,
                 null,
                 null,
                 "-"
@@ -4266,9 +4294,9 @@
               "cells": [
                 "VRANJSKI PRIBOJ",
                 "JUŽNA MORAVA",
-                -185,
-                0,
-                1.88,
+                -184,
+                1,
+                2.2,
                 null,
                 "-"
               ],
@@ -4278,9 +4306,9 @@
               "cells": [
                 "GRDELICA",
                 "JUŽNA MORAVA",
-                47,
-                -3,
-                16.4,
+                50,
+                3,
+                17.5,
                 null,
                 "-"
               ],
@@ -4290,10 +4318,10 @@
               "cells": [
                 "KORVINGRAD",
                 "JUŽNA MORAVA",
-                -173,
-                -1,
-                19.1,
-                2.7,
+                -185,
+                -12,
+                15.5,
+                2.9,
                 "-"
               ],
               "href": "https://www.hidmet.gov.rs/latin/hidrologija/izvestajne/opseg.php?hm_id=47550"
@@ -4302,9 +4330,9 @@
               "cells": [
                 "ALEKSINAC",
                 "JUŽNA MORAVA",
-                -78,
-                1,
-                73,
+                -79,
+                -1,
+                67,
                 null,
                 "-"
               ],
@@ -4314,10 +4342,10 @@
               "cells": [
                 "MOJSINJE",
                 "JUŽNA MORAVA",
-                89,
-                11,
-                74,
-                4.1,
+                92,
+                3,
+                76.7,
+                4.7,
                 "-"
               ],
               "href": "https://www.hidmet.gov.rs/latin/hidrologija/izvestajne/bezprognoza.php?hm_id=47590"
@@ -4326,9 +4354,9 @@
               "cells": [
                 "VLASOTINCE",
                 "VLASINA",
-                15,
-                1,
-                2.09,
+                17,
+                2,
+                2.3,
                 null,
                 "-"
               ],
@@ -4338,9 +4366,9 @@
               "cells": [
                 "LESKOVAC",
                 "VETERNICA",
-                34,
-                0,
-                1.08,
+                39,
+                5,
+                1.75,
                 null,
                 "-"
               ],
@@ -4350,10 +4378,10 @@
               "cells": [
                 "PEČENJEVCE",
                 "JABLANICA",
-                18,
-                -1,
-                0.9,
-                3.4,
+                19,
+                1,
+                1.04,
+                3.3,
                 "-"
               ],
               "href": "https://www.hidmet.gov.rs/latin/hidrologija/izvestajne/bezprognoza.php?hm_id=47740"
@@ -4362,9 +4390,9 @@
               "cells": [
                 "PEPELJEVAC",
                 "TOPLICA",
-                -2,
-                -1,
-                1.91,
+                2,
+                4,
+                2.54,
                 null,
                 "-"
               ],
@@ -4375,7 +4403,7 @@
                 "DOLJEVAC",
                 "TOPLICA",
                 -14,
-                -1,
+                0,
                 4.06,
                 null,
                 "-"
@@ -4386,9 +4414,9 @@
               "cells": [
                 "PIROT",
                 "NIŠAVA",
-                35,
-                50,
-                48,
+                -16,
+                -51,
+                20.5,
                 null,
                 "-"
               ],
@@ -4398,9 +4426,9 @@
               "cells": [
                 "NIŠ",
                 "NIŠAVA",
-                119,
-                1,
-                52.9,
+                114,
+                -5,
+                48.4,
                 null,
                 "-"
               ],
@@ -4410,9 +4438,9 @@
               "cells": [
                 "KRATOVSKA STENA",
                 "ZAPADNA MORAVA",
-                232,
-                2,
-                18.4,
+                229,
+                -3,
+                17.3,
                 null,
                 "-"
               ],
@@ -4434,10 +4462,10 @@
               "cells": [
                 "JASIKA",
                 "ZAPADNA MORAVA",
-                -122,
-                -5,
-                47.4,
-                2.2,
+                -118,
+                4,
+                51,
+                2.6,
                 "-"
               ],
               "href": "https://www.hidmet.gov.rs/latin/hidrologija/izvestajne/prognoza.php?hm_id=47195"
@@ -4446,10 +4474,10 @@
               "cells": [
                 "RAŠKA",
                 "IBAR",
-                175,
-                -2,
-                23.5,
-                3.4,
+                177,
+                2,
+                24.5,
+                1.8,
                 "-"
               ],
               "href": "https://www.hidmet.gov.rs/latin/hidrologija/izvestajne/bezprognoza.php?hm_id=47260"
@@ -4458,10 +4486,10 @@
               "cells": [
                 "MATARUŠKA BANJA",
                 "IBAR",
-                -3,
-                2,
-                32.4,
-                3.2,
+                3,
+                6,
+                37.5,
+                3.4,
                 "-"
               ],
               "href": "https://www.hidmet.gov.rs/latin/hidrologija/izvestajne/bezprognoza.php?hm_id=47296"
@@ -4470,9 +4498,9 @@
               "cells": [
                 "VELIKO SELO",
                 "MLAVA",
-                62,
-                0,
-                5.1,
+                64,
+                2,
+                5.42,
                 null,
                 "-"
               ],
@@ -4482,10 +4510,10 @@
               "cells": [
                 "KUSIĆ",
                 "NERA",
-                58,
-                0,
-                8.64,
+                60,
                 2,
+                9.1,
+                4,
                 "-"
               ],
               "href": "https://www.hidmet.gov.rs/latin/hidrologija/izvestajne/bezprognoza.php?hm_id=42660"
@@ -4494,9 +4522,9 @@
               "cells": [
                 "MARKOVIĆEVO",
                 "BRZAVA",
-                -132,
-                2,
-                2.78,
+                -134,
+                -2,
+                2.66,
                 1,
                 "-"
               ],
@@ -4507,7 +4535,7 @@
                 "VATIN",
                 "MORAVICA",
                 62,
-                -1,
+                0,
                 0.028,
                 null,
                 "-"
@@ -4518,8 +4546,8 @@
               "cells": [
                 "KUŠTILJ",
                 "KARAŠ",
+                2,
                 1,
-                -1,
                 null,
                 null,
                 "-"
@@ -4542,9 +4570,9 @@
               "cells": [
                 "ZAJEČAR",
                 "BELI TIMOK",
-                -76,
-                0,
-                3.73,
+                -77,
+                -1,
+                3.59,
                 null,
                 "-"
               ],
@@ -4554,9 +4582,9 @@
               "cells": [
                 "ČOKONJAR",
                 "VELIKI TIMOK",
-                95,
-                -2,
-                4.55,
+                96,
+                1,
+                4.64,
                 null,
                 "-"
               ],
@@ -4571,17 +4599,17 @@
     {
       "id": "prognoza-voda",
       "sourceUrl": "https://www.hidmet.gov.rs/latin/prognoza/prognoza_voda.php",
-      "fetchedAt": "2026-12-10T22:54:20.215Z",
-      "lastAttemptAt": "2026-12-10T22:54:20.215Z",
+      "fetchedAt": "2026-12-11T12:04:47.992Z",
+      "lastAttemptAt": "2026-12-11T12:04:47.992Z",
       "status": "ok",
-      "issuedAt": "2026-12-10T08:58:34.000Z",
+      "issuedAt": "2026-12-11T09:03:47.000Z",
       "observedAt": null,
       "validDates": [
-        "2026-12-10",
         "2026-12-11",
         "2026-12-12",
         "2026-12-13",
-        "2026-12-14"
+        "2026-12-14",
+        "2026-12-15"
       ],
       "noteSr": "Prva kolona datuma je osmotren vodostaj, slede četiri prognozirana dana. Kote odbrane su referentni pragovi; ovaj prikaz ne proglašava stanje odbrane od poplava.",
       "noteEn": "The first date is an observation, followed by four forecast days. Defence thresholds are reference values; this view does not declare a flood defence state.",
@@ -4603,14 +4631,8 @@
               "kind": "text"
             },
             {
-              "sr": "2026-12-10 · osmotreno",
-              "en": "2026-12-10 · observed",
-              "unit": "cm",
-              "kind": "number"
-            },
-            {
-              "sr": "2026-12-11",
-              "en": "2026-12-11",
+              "sr": "2026-12-11 · osmotreno",
+              "en": "2026-12-11 · observed",
               "unit": "cm",
               "kind": "number"
             },
@@ -4633,6 +4655,12 @@
               "kind": "number"
             },
             {
+              "sr": "2026-12-15",
+              "en": "2026-12-15",
+              "unit": "cm",
+              "kind": "number"
+            },
+            {
               "sr": "Redovna odbrana · kota",
               "en": "Regular defence threshold",
               "unit": "cm",
@@ -4650,11 +4678,11 @@
               "cells": [
                 "BEZDAN",
                 "DUNAV",
-                -104,
-                -112,
                 -113,
-                -104,
-                -72,
+                -112,
+                -107,
+                -94,
+                -57,
                 500,
                 700
               ],
@@ -4664,11 +4692,11 @@
               "cells": [
                 "APATIN",
                 "DUNAV",
-                -45,
-                -47,
-                -45,
-                -42,
-                -22,
+                -54,
+                -60,
+                -52,
+                -40,
+                -10,
                 600,
                 750
               ],
@@ -4678,11 +4706,11 @@
               "cells": [
                 "BOGOJEVO",
                 "DUNAV",
-                -49,
-                -51,
-                -53,
+                -56,
+                -59,
+                -57,
                 -50,
-                -42,
+                -38,
                 600,
                 700
               ],
@@ -4692,11 +4720,11 @@
               "cells": [
                 "BAČKA PALANKA",
                 "DUNAV",
-                -27,
                 -31,
-                -34,
                 -37,
-                -33,
+                -41,
+                -31,
+                -23,
                 530,
                 650
               ],
@@ -4706,11 +4734,11 @@
               "cells": [
                 "NOVI SAD",
                 "DUNAV",
-                -13,
                 -16,
-                -19,
-                -22,
-                -18,
+                -21,
+                -24,
+                -11,
+                0,
                 450,
                 700
               ],
@@ -4720,10 +4748,10 @@
               "cells": [
                 "SLANKAMEN",
                 "DUNAV",
-                98,
-                94,
-                89,
+                92,
                 87,
+                83,
+                80,
                 85,
                 null,
                 null
@@ -4734,11 +4762,11 @@
               "cells": [
                 "ZEMUN",
                 "DUNAV",
-                216,
-                216,
-                215,
-                213,
-                210,
+                211,
+                207,
+                204,
+                202,
+                202,
                 550,
                 650
               ],
@@ -4748,11 +4776,11 @@
               "cells": [
                 "PANČEVO",
                 "DUNAV",
-                252,
-                252,
-                251,
-                249,
-                246,
+                248,
+                244,
+                241,
+                239,
+                239,
                 530,
                 650
               ],
@@ -4762,10 +4790,10 @@
               "cells": [
                 "SMEDEREVO",
                 "DUNAV",
-                440,
-                438,
-                436,
+                439,
+                437,
                 434,
+                430,
                 430,
                 600,
                 700
@@ -4776,11 +4804,11 @@
               "cells": [
                 "NOVI KNEŽEVAC",
                 "TISA",
-                163,
-                163,
-                163,
+                166,
+                164,
                 162,
-                162,
+                165,
+                167,
                 550,
                 750
               ],
@@ -4790,11 +4818,11 @@
               "cells": [
                 "SENTA",
                 "TISA",
-                232,
-                232,
-                232,
+                233,
                 231,
-                231,
+                229,
+                232,
+                234,
                 600,
                 800
               ],
@@ -4804,11 +4832,11 @@
               "cells": [
                 "TITEL",
                 "TISA",
-                94,
-                93,
-                90,
                 88,
-                86,
+                84,
+                79,
+                76,
+                81,
                 500,
                 650
               ],
@@ -4818,11 +4846,11 @@
               "cells": [
                 "SREMSKA MITROVICA",
                 "SAVA",
-                205,
-                197,
-                189,
-                184,
-                181,
+                198,
+                195,
+                191,
+                187,
+                191,
                 650,
                 750
               ],
@@ -4832,11 +4860,11 @@
               "cells": [
                 "ŠABAC",
                 "SAVA",
-                86,
-                79,
-                72,
+                77,
+                74,
+                71,
                 68,
-                66,
+                71,
                 400,
                 500
               ],
@@ -4846,11 +4874,11 @@
               "cells": [
                 "BEOGRAD",
                 "SAVA",
-                175,
-                175,
-                174,
-                172,
-                169,
+                170,
+                166,
+                163,
+                161,
+                161,
                 500,
                 600
               ],
@@ -4860,9 +4888,9 @@
               "cells": [
                 "VARVARIN",
                 "VELIKA MORAVA",
-                -159,
-                -152,
-                -145,
+                -156,
+                -149,
+                -140,
                 null,
                 null,
                 400,
@@ -4874,9 +4902,9 @@
               "cells": [
                 "ĆUPRIJA",
                 "VELIKA MORAVA",
-                -67,
-                -61,
-                -56,
+                -63,
+                -58,
+                -50,
                 null,
                 null,
                 400,
@@ -4888,9 +4916,9 @@
               "cells": [
                 "BAGRDAN",
                 "VELIKA MORAVA",
-                18,
                 21,
-                26,
+                25,
+                30,
                 null,
                 null,
                 500,
@@ -4902,8 +4930,8 @@
               "cells": [
                 "LJUBIČEVSKI MOST",
                 "VELIKA MORAVA",
-                -364,
-                -359,
+                -361,
+                -360,
                 -355,
                 -350,
                 null,
@@ -4916,9 +4944,9 @@
               "cells": [
                 "ALEKSINAC",
                 "JUŽNA MORAVA",
-                -78,
-                -63,
-                -55,
+                -79,
+                -68,
+                -60,
                 null,
                 null,
                 300,
@@ -4930,9 +4958,9 @@
               "cells": [
                 "JASIKA",
                 "ZAPADNA MORAVA",
-                -122,
                 -118,
-                -115,
+                -110,
+                -102,
                 null,
                 null,
                 350,
@@ -4949,15 +4977,15 @@
     {
       "id": "mali-tokovi",
       "sourceUrl": "https://www.hidmet.gov.rs/latin/prognoza/hbv/index.php",
-      "fetchedAt": "2026-12-10T22:54:20.608Z",
-      "lastAttemptAt": "2026-12-10T22:54:20.608Z",
+      "fetchedAt": "2026-12-11T12:04:48.334Z",
+      "lastAttemptAt": "2026-12-11T12:04:48.334Z",
       "status": "ok",
       "issuedAt": null,
       "observedAt": null,
       "validDates": [
-        "2026-12-10",
         "2026-12-11",
-        "2026-12-12"
+        "2026-12-12",
+        "2026-12-13"
       ],
       "noteSr": "Kvalitativna hidrološka tendencija. Površina sliva je u km². Simboli ne predstavljaju numeričku prognozu vodostaja.",
       "noteEn": "Qualitative hydrological tendencies. Basin area is in km². Symbols are not numeric stage forecasts.",
@@ -4974,11 +5002,6 @@
               "kind": "text"
             },
             {
-              "sr": "2026-12-10",
-              "en": "2026-12-10",
-              "kind": "text"
-            },
-            {
               "sr": "2026-12-11",
               "en": "2026-12-11",
               "kind": "text"
@@ -4987,69 +5010,74 @@
               "sr": "2026-12-12",
               "en": "2026-12-12",
               "kind": "text"
+            },
+            {
+              "sr": "2026-12-13",
+              "en": "2026-12-13",
+              "kind": "text"
             }
           ],
           "rows": [
             {
               "cells": [
                 "Jadar 959 km² · Lešnica",
-                "Stagnacija / Steady",
-                "Stagnacija / Steady",
-                "Porast / Rise"
+                "Porast / Rise",
+                "Porast / Rise",
+                "Stagnacija / Steady"
               ],
               "href": "https://www.hidmet.gov.rs/latin/prognoza/hbv/sliv.php?sliv_id=10"
             },
             {
               "cells": [
                 "Kolubara 995 km² · Slovac",
-                "Stagnacija / Steady",
-                "Stagnacija / Steady",
-                "Porast / Rise"
+                "Porast / Rise",
+                "Porast / Rise",
+                "Stagnacija / Steady"
               ],
               "href": "https://www.hidmet.gov.rs/latin/prognoza/hbv/sliv.php?sliv_id=20"
             },
             {
               "cells": [
                 "Tamnava 385 km² · Ćemanov Most",
-                "Stagnacija / Steady",
-                "Stagnacija / Steady",
-                "Porast / Rise"
+                "Porast / Rise",
+                "Porast / Rise",
+                "Stagnacija / Steady"
               ],
               "href": "https://www.hidmet.gov.rs/latin/prognoza/hbv/sliv.php?sliv_id=30"
             },
             {
               "cells": [
                 "Ub 214 km² · Ub",
-                "Stagnacija / Steady",
-                "Stagnacija / Steady",
-                "Porast / Rise"
+                "Porast / Rise",
+                "Porast / Rise",
+                "Stagnacija / Steady"
               ],
               "href": "https://www.hidmet.gov.rs/latin/prognoza/hbv/sliv.php?sliv_id=40"
             },
             {
               "cells": [
                 "Ljig 679 km² · Bogovađa",
-                "Stagnacija / Steady",
-                "Stagnacija / Steady",
-                "Porast / Rise"
+                "Porast / Rise",
+                "Porast / Rise",
+                "Stagnacija / Steady"
               ],
               "href": "https://www.hidmet.gov.rs/latin/prognoza/hbv/sliv.php?sliv_id=50"
             },
             {
               "cells": [
                 "Jasenica 496 km² · Smederevska Palanka",
-                "Stagnacija / Steady",
-                "Stagnacija / Steady",
-                "Porast / Rise"
+                "Porast / Rise",
+                "Porast / Rise",
+                "Stagnacija / Steady"
               ],
               "href": "https://www.hidmet.gov.rs/latin/prognoza/hbv/sliv.php?sliv_id=60"
             },
             {
               "cells": [
                 "Kubršnica 743 km² · Smederevska Palanka",
-                "Stagnacija / Steady",
-                "Stagnacija / Steady",
-                "Porast / Rise"
+                "Porast / Rise",
+                "Porast / Rise",
+                "Stagnacija / Steady"
               ],
               "href": "https://www.hidmet.gov.rs/latin/prognoza/hbv/sliv.php?sliv_id=70"
             },
@@ -5179,8 +5207,8 @@
     {
       "id": "radar",
       "sourceUrl": "https://www.hidmet.gov.rs/latin/osmotreni/radarska3.php",
-      "fetchedAt": "2026-12-10T22:54:20.794Z",
-      "lastAttemptAt": "2026-12-10T22:54:20.794Z",
+      "fetchedAt": "2026-12-11T12:04:48.527Z",
+      "lastAttemptAt": "2026-12-11T12:04:48.527Z",
       "status": "ok",
       "issuedAt": null,
       "observedAt": "2026-12-10T15:45:00.000Z",
@@ -5228,8 +5256,8 @@
     {
       "id": "satelit",
       "sourceUrl": "https://www.hidmet.gov.rs/latin/osmotreni/satelit_anim.php?type=Ser_com",
-      "fetchedAt": "2026-12-10T22:54:20.976Z",
-      "lastAttemptAt": "2026-12-10T22:54:20.976Z",
+      "fetchedAt": "2026-12-11T12:04:48.710Z",
+      "lastAttemptAt": "2026-12-11T12:04:48.710Z",
       "status": "ok",
       "issuedAt": null,
       "observedAt": null,
@@ -5269,19 +5297,19 @@
     {
       "id": "upozorenja",
       "sourceUrl": "https://www.hidmet.gov.rs/latin/upozorenja/index.php",
-      "fetchedAt": "2026-12-10T22:54:21.159Z",
-      "lastAttemptAt": "2026-12-10T22:54:21.159Z",
+      "fetchedAt": "2026-12-11T12:04:48.898Z",
+      "lastAttemptAt": "2026-12-11T12:04:48.898Z",
       "status": "ok",
       "issuedAt": null,
       "observedAt": null,
-      "validFrom": "2026-12-07T11:33:00.000Z",
-      "validUntil": "2026-12-14T11:33:00.000Z",
+      "validFrom": "2026-12-11T07:28:00.000Z",
+      "validUntil": "2026-12-15T07:28:00.000Z",
       "validPeriods": [
         {
           "sr": "Hidrološko upozorenje",
           "en": "Hydrological warning",
-          "from": "2026-12-07T11:33:00.000Z",
-          "until": "2026-12-14T11:33:00.000Z"
+          "from": "2026-12-11T07:28:00.000Z",
+          "until": "2026-12-15T07:28:00.000Z"
         }
       ],
       "validDates": [],
@@ -5292,7 +5320,7 @@
       "text": [
         {
           "heading": "Meteorološka i hidrološka upozorenja",
-          "body": "UPOZORENJA RHMZ RHMZ Srbije 10.12.2026 Trenutno nema aktuelnog meteorološkog upozorenja. Hidrološko upozorenje Na Dunavu od Bezdana do Novog Sada i na Tisi kod Titela narednih dana vodostaji će se kretati ispod niskih plovidbenih nivoa. Za više detalja pogledajte: Prognoza voda Upozorenje je za period od: 12:33 07.12.2026. do: 12:33 14.12.2026. RHMZ Srbije 10.12.2026 Trenutno nema aktuelnog agrometeorološkog upozorenja. RHMZ Srbije 10.12.2026 Trenutno nema vanredne agrometeorološke informacije.",
+          "body": "UPOZORENJA RHMZ RHMZ Srbije 11.12.2026 Trenutno nema aktuelnog meteorološkog upozorenja. Hidrološko upozorenje Na Dunavu od Bezdana do Novog Sada i na Tisi kod Titela narednih dana vodostaji će se kretati ispod niskih plovidbenih nivoa. Za više detalja pogledajte: Prognoza voda Upozorenje je za period od: 08:28 11.12.2026. do: 08:28 15.12.2026. RHMZ Srbije 11.12.2026 Trenutno nema aktuelnog agrometeorološkog upozorenja. RHMZ Srbije 11.12.2026 Trenutno nema vanredne agrometeorološke informacije.",
           "date": null
         }
       ],
@@ -5301,19 +5329,19 @@
     {
       "id": "najave",
       "sourceUrl": "https://www.hidmet.gov.rs/latin/upozorenja/najava.php",
-      "fetchedAt": "2026-12-10T22:54:21.343Z",
-      "lastAttemptAt": "2026-12-10T22:54:21.343Z",
+      "fetchedAt": "2026-12-11T12:04:49.110Z",
+      "lastAttemptAt": "2026-12-11T12:04:49.110Z",
       "status": "ok",
-      "issuedAt": "2026-12-10T21:15:00.000Z",
+      "issuedAt": "2026-12-11T11:55:00.000Z",
       "observedAt": null,
       "validFrom": "2026-12-10T17:25:00.000Z",
-      "validUntil": "2026-12-11T03:20:00.000Z",
+      "validUntil": "2026-12-11T13:57:00.000Z",
       "validPeriods": [
         {
           "sr": "Meteorološka najava",
           "en": "Weather advisory",
           "from": "2026-12-10T17:25:00.000Z",
-          "until": "2026-12-11T03:20:00.000Z"
+          "until": "2026-12-11T13:57:00.000Z"
         }
       ],
       "validDates": [],
@@ -5324,7 +5352,7 @@
       "text": [
         {
           "heading": "Meteorološke najave",
-          "body": "NAJAVE RHMZ Meteorološka najava ČETRVRTAK, 10.12.2026. u 22:15 h U toku noći u većem delu Srbije suvo, po kotlinama i duž rečnih tokova na jugozapadu, jugu i u centralnim predelima magla koja će mestimično smanjivati vidlјivost na 200 do 500 m, ponegde i ispod 100 m, uz slab mraz i poledicu. U drugom delu noći i rano ujutro najpre na severu i severozapadu Vojvodine naoblačenje sa kišom. Najava je za period od: 18:25 10.12.2026. do: 04:20 11.12.2026. RHMZ Srbije 10.12.2026 Trenutno nema aktuelne hidrološke najave.",
+          "body": "NAJAVE RHMZ Meteorološka najava PETAK, 11.12.2026. u 12:55 h U naredna dva sata oblačno, mestimično sa kišom slabog i umerenog inteziteta. Po kotlinama jugozapadne Srbije ponegde magla koja će smanjivati vidlјivost na 500 m. Na području Beograda oblačno sa kišom. Najava je za period od: 18:25 10.12.2026. do: 14:57 11.12.2026. RHMZ Srbije 11.12.2026 Trenutno nema aktuelne hidrološke najave.",
           "date": null
         }
       ],
@@ -5333,8 +5361,8 @@
     {
       "id": "hitna-upozorenja",
       "sourceUrl": "https://www.hidmet.gov.rs/latin/upozorenja/index1.php",
-      "fetchedAt": "2026-12-10T22:54:21.525Z",
-      "lastAttemptAt": "2026-12-10T22:54:21.525Z",
+      "fetchedAt": "2026-12-11T12:04:49.301Z",
+      "lastAttemptAt": "2026-12-11T12:04:49.301Z",
       "status": "ok",
       "issuedAt": null,
       "observedAt": null,
@@ -5347,7 +5375,7 @@
       "text": [
         {
           "heading": "Hitna upozorenja",
-          "body": "HITNO UPOZORENJE RHMZ RHMZ Srbije 10.12.2026 Trenutno nema hitnog upozorenja.",
+          "body": "HITNO UPOZORENJE RHMZ RHMZ Srbije 11.12.2026 Trenutno nema hitnog upozorenja.",
           "date": null
         }
       ],
